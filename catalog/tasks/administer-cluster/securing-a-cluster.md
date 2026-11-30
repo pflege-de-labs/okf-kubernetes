@@ -4,16 +4,16 @@ title: Securing a Cluster
 description: This document covers topics related to protecting a cluster from accidental or malicious access and provides recommendations on overall security.
 resource: https://kubernetes.io/docs/tasks/administer-cluster/securing-a-cluster/
 tags: [kubernetes, tasks, administer-cluster]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-23T15:56:50Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/a81f5383d57959d479d946ae3ad2c620ceb11e6a/content/en/docs/tasks/administer-cluster/securing-a-cluster.md
+    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/tasks/administer-cluster/securing-a-cluster.md
     title: 'Kubernetes website source: tasks/administer-cluster/securing-a-cluster.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/tasks/administer-cluster/securing-a-cluster/
     title: Securing a Cluster | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: a81f5383d57959d479d946ae3ad2c620ceb11e6a
+source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
 source_path: content/en/docs/tasks/administer-cluster/securing-a-cluster.md
 ---
 

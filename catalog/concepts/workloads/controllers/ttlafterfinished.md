@@ -4,16 +4,16 @@ title: Automatic Cleanup for Finished Jobs
 description: A time-to-live mechanism to clean up old Jobs that have finished execution.
 resource: https://kubernetes.io/docs/concepts/workloads/controllers/ttlafterfinished/
 tags: [kubernetes, concepts, workloads]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-23T15:56:50Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/a81f5383d57959d479d946ae3ad2c620ceb11e6a/content/en/docs/concepts/workloads/controllers/ttlafterfinished.md
+    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/concepts/workloads/controllers/ttlafterfinished.md
     title: 'Kubernetes website source: concepts/workloads/controllers/ttlafterfinished.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/concepts/workloads/controllers/ttlafterfinished/
     title: Automatic Cleanup for Finished Jobs | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: a81f5383d57959d479d946ae3ad2c620ceb11e6a
+source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
 source_path: content/en/docs/concepts/workloads/controllers/ttlafterfinished.md
 ---
 

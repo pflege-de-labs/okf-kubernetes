@@ -4,16 +4,16 @@ title: Deployments
 description: A Deployment manages a set of Pods to run an application workload, usually one that doesn't maintain state.
 resource: https://kubernetes.io/docs/concepts/workloads/controllers/deployment/
 tags: [kubernetes, concepts, workloads]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-23T15:56:50Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/a81f5383d57959d479d946ae3ad2c620ceb11e6a/content/en/docs/concepts/workloads/controllers/deployment.md
+    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/concepts/workloads/controllers/deployment.md
     title: 'Kubernetes website source: concepts/workloads/controllers/deployment.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/concepts/workloads/controllers/deployment/
     title: Deployments | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: a81f5383d57959d479d946ae3ad2c620ceb11e6a
+source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
 source_path: content/en/docs/concepts/workloads/controllers/deployment.md
 ---
 
@@ -43,7 +43,7 @@ The following are typical use cases for Deployments:
 
 The following is an example of a Deployment. It creates a ReplicaSet to bring up three `nginx` Pods:
 
-[`controllers/nginx-deployment.yaml`](https://github.com/kubernetes/website/blob/a81f5383d57959d479d946ae3ad2c620ceb11e6a/content/en/examples/controllers/nginx-deployment.yaml)
+[`controllers/nginx-deployment.yaml`](https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/examples/controllers/nginx-deployment.yaml)
 
 ```yaml
 apiVersion: apps/v1

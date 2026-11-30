@@ -4,16 +4,16 @@ title: Overprovision Node Capacity For A Cluster
 description: This page guides you through configuring Node overprovisioning in your Kubernetes cluster.
 resource: https://kubernetes.io/docs/tasks/administer-cluster/node-overprovisioning/
 tags: [kubernetes, tasks, administer-cluster]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-23T15:56:50Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/a81f5383d57959d479d946ae3ad2c620ceb11e6a/content/en/docs/tasks/administer-cluster/node-overprovisioning.md
+    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/tasks/administer-cluster/node-overprovisioning.md
     title: 'Kubernetes website source: tasks/administer-cluster/node-overprovisioning.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/tasks/administer-cluster/node-overprovisioning/
     title: Overprovision Node Capacity For A Cluster | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: a81f5383d57959d479d946ae3ad2c620ceb11e6a
+source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
 source_path: content/en/docs/tasks/administer-cluster/node-overprovisioning.md
 ---
 
@@ -45,7 +45,7 @@ Begin by defining a PriorityClass for the placeholder Pods. First, create a Prio
 negative priority value, that you will shortly assign to the placeholder pods.
 Later, you will set up a Deployment that uses this PriorityClass
 
-[`priorityclass/low-priority-class.yaml`](https://github.com/kubernetes/website/blob/a81f5383d57959d479d946ae3ad2c620ceb11e6a/content/en/examples/priorityclass/low-priority-class.yaml)
+[`priorityclass/low-priority-class.yaml`](https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/examples/priorityclass/low-priority-class.yaml)
 
 ```yaml
 apiVersion: scheduling.k8s.io/v1
@@ -72,7 +72,7 @@ is a capacity shortage, the control plane will pick one these placeholder pods a
 
 Review the sample manifest:
 
-[`deployments/deployment-with-capacity-reservation.yaml`](https://github.com/kubernetes/website/blob/a81f5383d57959d479d946ae3ad2c620ceb11e6a/content/en/examples/deployments/deployment-with-capacity-reservation.yaml)
+[`deployments/deployment-with-capacity-reservation.yaml`](https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/examples/deployments/deployment-with-capacity-reservation.yaml)
 
 ```yaml
 apiVersion: apps/v1

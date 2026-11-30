@@ -4,16 +4,16 @@ title: FieldSelectorAttributes
 description: 'FieldSelectorAttributes indicates a field limited access. Webhook authors are encouraged to * ensure rawSelector and requirements are not both set * consider the requirements field if set * not try to parse or consider the rawSelector field if set. This is to avoid another CVE-2022-2880 (i.e. getting different systems to agree on how exactly to parse a query is not something we want), see https://www.oxeye.io/resources/golang-parameter-smuggling-attack for more details. For the *SubjectAccessReview endpoints of the kube-apiserver: * If rawSelector is empty and requirements are empty, the request is not limited. * If rawSelector is present and requirements are empty, the rawSelector will be parsed and limited if the parsing succeeds. * If rawSelector is empty and requirements are present, the requirements should be honored * If rawSelector is present and requirements are present, the request is invalid.'
 resource: https://kubernetes.io/docs/reference/kubernetes-api/definitions/field-selector-attributes-v1-authorization/
 tags: [kubernetes, reference, kubernetes-api]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-23T15:56:50Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/a81f5383d57959d479d946ae3ad2c620ceb11e6a/content/en/docs/reference/kubernetes-api/definitions/field-selector-attributes-v1-authorization.md
+    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/reference/kubernetes-api/definitions/field-selector-attributes-v1-authorization.md
     title: 'Kubernetes website source: reference/kubernetes-api/definitions/field-selector-attributes-v1-authorization.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/reference/kubernetes-api/definitions/field-selector-attributes-v1-authorization/
     title: FieldSelectorAttributes | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: a81f5383d57959d479d946ae3ad2c620ceb11e6a
+source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
 source_path: content/en/docs/reference/kubernetes-api/definitions/field-selector-attributes-v1-authorization.md
 api_metadata:
   apiVersion: authorization.k8s.io/v1

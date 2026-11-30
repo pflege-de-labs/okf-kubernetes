@@ -4,16 +4,16 @@ title: Resource Management for Pods and Containers
 description: When you specify a Pod, you can optionally specify how much of each resource a container needs.
 resource: https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/
 tags: [kubernetes, concepts, configuration]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-23T15:56:50Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/a81f5383d57959d479d946ae3ad2c620ceb11e6a/content/en/docs/concepts/configuration/manage-resources-containers.md
+    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/concepts/configuration/manage-resources-containers.md
     title: 'Kubernetes website source: concepts/configuration/manage-resources-containers.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/
     title: Resource Management for Pods and Containers | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: a81f5383d57959d479d946ae3ad2c620ceb11e6a
+source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
 source_path: content/en/docs/concepts/configuration/manage-resources-containers.md
 ---
 
@@ -122,17 +122,46 @@ including the following:
 Although you can only specify requests and limits for individual containers,
 it is also useful to think about the overall resource requests and limits for
 a Pod.
-For a particular resource, a *Pod resource request/limit* is the sum of the
-resource requests/limits of that type for each container in the Pod.
+For a particular resource, the Pod's *effective request/limit* aggregates that resource across
+its containers. Because init containers run before the other containers, this is not a plain
+sum; see
+[Resource sharing within containers](/concepts/workloads/pods/init-containers.md#resource-sharing-within-containers)
+for how it is calculated. Any [Pod overhead](/concepts/scheduling-eviction/pod-overhead.md) is added
+on top, and [Pod-level resources](#pod-level-resource-specification), if you set them, replace
+the aggregate for the resources they name.
+
+### Unspecified and zero limits {#unspecified-and-zero-limits}
+
+When a container's limit is left unspecified or set to `0`, the behavior depends on the
+resource:
+
+* For `cpu` and `memory`, the kubelet treats a limit of `0` the same as not specifying a
+  limit at all.
+  If the Pod sets a Pod-level limit for that resource, the kubelet gives the container the
+  Pod-level limit. If not, nothing limits that container.
+* For `hugepages-<size>`, not specifying a limit means the same as a limit of `0`, and the
+  container cannot allocate huge pages of that size — unless the Pod specifies a
+  [Pod-level](#pod-level-resource-specification) `hugepages-<size>` limit, which the container
+  then inherits. You cannot overcommit huge pages, so a container that needs them must have a
+  limit, either its own or the Pod's.
+
+The kubelet also sets cgroup limits for the Pod as a whole. If you do not specify
+Pod-level limits, it derives them from the container limits:
+
+* For `cpu` and `memory`, the aggregate of the container limits applies only if every init
+  container and every regular container specifies a limit for that resource. If any of them
+  leaves the limit unspecified or sets it to `0`, that container can use as much as the node
+  allows, so the Pod as a whole is not limited for that resource either.
+* For `hugepages-<size>`, the Pod gets the aggregate amount for that page size. Huge pages
+  cannot be overcommitted, so every container's request and limit are equal and there is no
+  partially specified case.
 
 ## Pod-level resource specification
 
 **Feature state:** Kubernetes v1.34 [beta] (feature gate `PodLevelResources`, enabled by default)
 
-Provided your cluster has the `PodLevelResources`
-[feature gate](/reference/command-line-tools-reference/feature-gates.md) enabled,
-you can specify resource requests and limits at
-the Pod level. At the Pod level, Kubernetes 1.37
+You can specify resource requests and limits at the Pod level.
+At the Pod level, Kubernetes 1.37
 only supports resource requests or limits for specific resource types: `cpu` and /
 or `memory` and / or `hugepages`. With this feature, Kubernetes allows you to declare an overall resource
 budget for the Pod, which is especially helpful when dealing with a large number of
@@ -236,8 +265,6 @@ spec:
 
 **Feature state:** Kubernetes v1.34 [beta] (feature gate `PodLevelResources`, enabled by default)
 
-This feature can be enabled by setting the `PodLevelResources` 
-[feature gate](/reference/command-line-tools-reference/feature-gates.md).
 The following Pod has an explicit request of 1 CPU and 100 MiB of memory, and an
 explicit limit of 1 CPU and 200 MiB of memory. The `pod-resources-demo-ctr-1`
 container has explicit requests and limits set. However, the
@@ -245,7 +272,7 @@ container has explicit requests and limits set. However, the
 within the Pod resource boundaries, as it does not have explicit requests and limits
 set.
 
-[`pods/resource/pod-level-resources.yaml`](https://github.com/kubernetes/website/blob/a81f5383d57959d479d946ae3ad2c620ceb11e6a/content/en/examples/pods/resource/pod-level-resources.yaml)
+[`pods/resource/pod-level-resources.yaml`](https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/examples/pods/resource/pod-level-resources.yaml)
 
 ```yaml
 apiVersion: v1
@@ -421,8 +448,9 @@ If you are administering a cluster or namespace, you can also set
 [ResourceQuota](/concepts/policy/resource-quotas.md) that limits memory use;
 you may also want to define a [LimitRange](/concepts/policy/limit-range.md)
 for additional enforcement.
-If you specify a `spec.containers[].resources.limits.memory` for each Pod,
-then the maximum size of an `emptyDir` volume will be the pod's memory limit.
+If every container in a Pod specifies a memory limit, or the Pod itself specifies one, then
+the maximum size of a memory-backed `emptyDir` volume is the Pod's memory limit. Otherwise
+the volume can grow up to the node's allocatable memory.
 
 As an alternative, a cluster administrator can enforce size limits for
 `emptyDir` volumes in new Pods using a policy mechanism such as

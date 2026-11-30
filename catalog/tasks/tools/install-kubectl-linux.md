@@ -4,16 +4,16 @@ title: Install and Set Up kubectl on Linux
 description: You must use a kubectl version that is within one minor version difference of your cluster.
 resource: https://kubernetes.io/docs/tasks/tools/install-kubectl-linux/
 tags: [kubernetes, tasks, tools]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-23T15:56:50Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/a81f5383d57959d479d946ae3ad2c620ceb11e6a/content/en/docs/tasks/tools/install-kubectl-linux.md
+    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/tasks/tools/install-kubectl-linux.md
     title: 'Kubernetes website source: tasks/tools/install-kubectl-linux.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/tasks/tools/install-kubectl-linux/
     title: Install and Set Up kubectl on Linux | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: a81f5383d57959d479d946ae3ad2c620ceb11e6a
+source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
 source_path: content/en/docs/tasks/tools/install-kubectl-linux.md
 ---
 
@@ -56,16 +56,16 @@ The following methods exist for installing kubectl on Linux:
    To download a specific version, replace the `$(curl -L -s https://dl.k8s.io/release/stable.txt)`
    portion of the command with the specific version.
 
-   For example, to download version 1.37.1 on Linux x86-64, type:
+   For example, to download version 1.37.2 on Linux x86-64, type:
 
    ```bash
-   curl -LO https://dl.k8s.io/release/v1.37.1/bin/linux/amd64/kubectl
+   curl -LO https://dl.k8s.io/release/v1.37.2/bin/linux/amd64/kubectl
    ```
 
    And for Linux ARM64, type:
 
    ```bash
-   curl -LO https://dl.k8s.io/release/v1.37.1/bin/linux/arm64/kubectl
+   curl -LO https://dl.k8s.io/release/v1.37.2/bin/linux/arm64/kubectl
    ```
 
    

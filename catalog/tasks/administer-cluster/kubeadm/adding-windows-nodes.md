@@ -4,16 +4,16 @@ title: Adding Windows worker nodes
 description: This page explains how to add Windows worker nodes to a kubeadm cluster.
 resource: https://kubernetes.io/docs/tasks/administer-cluster/kubeadm/adding-windows-nodes/
 tags: [kubernetes, tasks, administer-cluster]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-23T15:56:50Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/a81f5383d57959d479d946ae3ad2c620ceb11e6a/content/en/docs/tasks/administer-cluster/kubeadm/adding-windows-nodes.md
+    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/tasks/administer-cluster/kubeadm/adding-windows-nodes.md
     title: 'Kubernetes website source: tasks/administer-cluster/kubeadm/adding-windows-nodes.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/tasks/administer-cluster/kubeadm/adding-windows-nodes/
     title: Adding Windows worker nodes | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: a81f5383d57959d479d946ae3ad2c620ceb11e6a
+source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
 source_path: content/en/docs/tasks/administer-cluster/kubeadm/adding-windows-nodes.md
 ---
 
@@ -73,7 +73,7 @@ Run the following commands to install kubeadm and the kubelet:
 
   ```PowerShell
   curl.exe -LO https://raw.githubusercontent.com/kubernetes-sigs/sig-windows-tools/master/hostprocess/PrepareNode.ps1
-  .\PrepareNode.ps1 -KubernetesVersion v1.37.1
+  .\PrepareNode.ps1 -KubernetesVersion v1.37.2
   ```
 
 * Adjust the parameter `KubernetesVersion` of `PrepareNode.ps1` if needed.

@@ -4,16 +4,16 @@ title: Sidecar Container
 description: An auxiliary container that stays running throughout the lifecycle of a Pod.
 resource: https://kubernetes.io/docs/reference/glossary/?all=true#term-sidecar-container
 tags: [kubernetes, reference, glossary, fundamental]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-23T15:56:50Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/a81f5383d57959d479d946ae3ad2c620ceb11e6a/content/en/docs/reference/glossary/sidecar-container.md
+    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/reference/glossary/sidecar-container.md
     title: 'Kubernetes website source: reference/glossary/sidecar-container.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/reference/glossary/?all=true#term-sidecar-container
     title: Sidecar Container | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: a81f5383d57959d479d946ae3ad2c620ceb11e6a
+source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
 source_path: content/en/docs/reference/glossary/sidecar-container.md
 ---
 

@@ -4,16 +4,16 @@ title: Ingress Controllers
 description: In order for an Ingress to work in your cluster, there must be an _ingress controller_ running. You need to select at least one ingress controller and make sure it is set up in your cluster. This page lists common ingress controllers that you can deploy.
 resource: https://kubernetes.io/docs/concepts/services-networking/ingress-controllers/
 tags: [kubernetes, concepts, services-networking]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-23T15:56:50Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/a81f5383d57959d479d946ae3ad2c620ceb11e6a/content/en/docs/concepts/services-networking/ingress-controllers.md
+    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/concepts/services-networking/ingress-controllers.md
     title: 'Kubernetes website source: concepts/services-networking/ingress-controllers.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/concepts/services-networking/ingress-controllers/
     title: Ingress Controllers | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: a81f5383d57959d479d946ae3ad2c620ceb11e6a
+source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
 source_path: content/en/docs/concepts/services-networking/ingress-controllers.md
 ---
 

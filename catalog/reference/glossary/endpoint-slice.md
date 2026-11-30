@@ -4,16 +4,16 @@ title: EndpointSlice
 description: EndpointSlices track the IP addresses of Pods for Services.
 resource: https://kubernetes.io/docs/reference/glossary/?all=true#term-endpoint-slice
 tags: [kubernetes, reference, glossary, networking]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-23T15:56:50Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/a81f5383d57959d479d946ae3ad2c620ceb11e6a/content/en/docs/reference/glossary/endpoint-slice.md
+    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/reference/glossary/endpoint-slice.md
     title: 'Kubernetes website source: reference/glossary/endpoint-slice.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/reference/glossary/?all=true#term-endpoint-slice
     title: EndpointSlice | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: a81f5383d57959d479d946ae3ad2c620ceb11e6a
+source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
 source_path: content/en/docs/reference/glossary/endpoint-slice.md
 ---
 

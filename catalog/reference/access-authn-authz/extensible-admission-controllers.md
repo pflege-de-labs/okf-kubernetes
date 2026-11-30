@@ -4,16 +4,16 @@ title: Dynamic Admission Control
 description: In addition to compiled-in admission plugins, admission plugins can be developed as extensions and run as webhooks configured at runtime.
 resource: https://kubernetes.io/docs/reference/access-authn-authz/extensible-admission-controllers/
 tags: [kubernetes, reference, access-authn-authz]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-23T15:56:50Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/a81f5383d57959d479d946ae3ad2c620ceb11e6a/content/en/docs/reference/access-authn-authz/extensible-admission-controllers.md
+    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/reference/access-authn-authz/extensible-admission-controllers.md
     title: 'Kubernetes website source: reference/access-authn-authz/extensible-admission-controllers.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/reference/access-authn-authz/extensible-admission-controllers/
     title: Dynamic Admission Control | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: a81f5383d57959d479d946ae3ad2c620ceb11e6a
+source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
 source_path: content/en/docs/reference/access-authn-authz/extensible-admission-controllers.md
 ---
 
@@ -293,7 +293,7 @@ token:
 The following example RBAC configuration allows a service account to request
 webhook authentication tokens scoped to the `mygroup.example.com` API group:
 
-[`access/extensible-admission-controllers/webhook-auth-attest-clusterrole.yaml`](https://github.com/kubernetes/website/blob/a81f5383d57959d479d946ae3ad2c620ceb11e6a/content/en/examples/access/extensible-admission-controllers/webhook-auth-attest-clusterrole.yaml)
+[`access/extensible-admission-controllers/webhook-auth-attest-clusterrole.yaml`](https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/examples/access/extensible-admission-controllers/webhook-auth-attest-clusterrole.yaml)
 
 ```yaml
 # ClusterRole granting attest permission for a specific API group

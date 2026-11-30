@@ -4,16 +4,16 @@ title: Windows containers in Kubernetes
 description: Windows applications constitute a large portion of the services and applications that run in many organizations.
 resource: https://kubernetes.io/docs/concepts/windows/intro/
 tags: [kubernetes, concepts, windows]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-23T15:56:50Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/a81f5383d57959d479d946ae3ad2c620ceb11e6a/content/en/docs/concepts/windows/intro.md
+    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/concepts/windows/intro.md
     title: 'Kubernetes website source: concepts/windows/intro.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/concepts/windows/intro/
     title: Windows containers in Kubernetes | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: a81f5383d57959d479d946ae3ad2c620ceb11e6a
+source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
 source_path: content/en/docs/concepts/windows/intro.md
 ---
 
@@ -292,7 +292,7 @@ network port spaces). Kubernetes uses pause containers to allow for worker conta
 crashing or restarting without losing any of the networking configuration.
 
 Kubernetes maintains a multi-architecture image that includes support for Windows.
-For Kubernetes v1.37.1 the recommended pause image is `registry.k8s.io/pause:3.6`.
+For Kubernetes v1.37.2 the recommended pause image is `registry.k8s.io/pause:3.6`.
 The [source code](https://github.com/kubernetes/kubernetes/tree/master/build/pause)
 is available on GitHub.
 

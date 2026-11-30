@@ -4,16 +4,16 @@ title: Resize CPU and Memory Resources assigned to Containers
 description: This page explains how to change the CPU and memory resource requests and limits assigned to a container *without recreating the Pod*.
 resource: https://kubernetes.io/docs/tasks/configure-pod-container/resize-container-resources/
 tags: [kubernetes, tasks, configure-pod-container]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-23T15:56:50Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/a81f5383d57959d479d946ae3ad2c620ceb11e6a/content/en/docs/tasks/configure-pod-container/resize-container-resources.md
+    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/tasks/configure-pod-container/resize-container-resources.md
     title: 'Kubernetes website source: tasks/configure-pod-container/resize-container-resources.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/tasks/configure-pod-container/resize-container-resources/
     title: Resize CPU and Memory Resources assigned to Containers | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: a81f5383d57959d479d946ae3ad2c620ceb11e6a
+source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
 source_path: content/en/docs/tasks/configure-pod-container/resize-container-resources.md
 min_kubernetes_server_version: "1.33"
 ---
@@ -223,7 +223,7 @@ kubectl create namespace qos-example
 
 First, create a Pod designed for in-place CPU resize and restart-required memory resize.
 
-[`pods/resource/pod-resize.yaml`](https://github.com/kubernetes/website/blob/a81f5383d57959d479d946ae3ad2c620ceb11e6a/content/en/examples/pods/resource/pod-resize.yaml)
+[`pods/resource/pod-resize.yaml`](https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/examples/pods/resource/pod-resize.yaml)
 
 ```yaml
 apiVersion: v1

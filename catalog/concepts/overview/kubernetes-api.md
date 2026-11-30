@@ -4,16 +4,16 @@ title: The Kubernetes API
 description: The Kubernetes API lets you query and manipulate the state of objects in Kubernetes. The core of Kubernetes' control plane is the API server and the HTTP API that it exposes. Users, the different parts of your cluster, and external components all communicate with one another through the API server.
 resource: https://kubernetes.io/docs/concepts/overview/kubernetes-api/
 tags: [kubernetes, concepts, overview]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-23T15:56:50Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/a81f5383d57959d479d946ae3ad2c620ceb11e6a/content/en/docs/concepts/overview/kubernetes-api.md
+    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/concepts/overview/kubernetes-api.md
     title: 'Kubernetes website source: concepts/overview/kubernetes-api.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/concepts/overview/kubernetes-api/
     title: The Kubernetes API | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: a81f5383d57959d479d946ae3ad2c620ceb11e6a
+source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
 source_path: content/en/docs/concepts/overview/kubernetes-api.md
 ---
 

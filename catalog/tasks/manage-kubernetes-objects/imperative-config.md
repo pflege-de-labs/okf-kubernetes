@@ -4,16 +4,16 @@ title: Imperative Management of Kubernetes Objects Using Configuration Files
 description: Kubernetes objects can be created, updated, and deleted by using the `kubectl` command-line tool along with an object configuration file written in YAML or JSON.
 resource: https://kubernetes.io/docs/tasks/manage-kubernetes-objects/imperative-config/
 tags: [kubernetes, tasks, manage-kubernetes-objects]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-23T15:56:50Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/a81f5383d57959d479d946ae3ad2c620ceb11e6a/content/en/docs/tasks/manage-kubernetes-objects/imperative-config.md
+    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/tasks/manage-kubernetes-objects/imperative-config.md
     title: 'Kubernetes website source: tasks/manage-kubernetes-objects/imperative-config.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/tasks/manage-kubernetes-objects/imperative-config/
     title: Imperative Management of Kubernetes Objects Using Configuration Files | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: a81f5383d57959d479d946ae3ad2c620ceb11e6a
+source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
 source_path: content/en/docs/tasks/manage-kubernetes-objects/imperative-config.md
 ---
 
