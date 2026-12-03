@@ -4,16 +4,16 @@ title: Installing Addons
 description: Add-ons extend the functionality of Kubernetes.
 resource: https://kubernetes.io/docs/concepts/cluster-administration/addons/
 tags: [kubernetes, concepts, cluster-administration]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-23T15:56:50Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/a81f5383d57959d479d946ae3ad2c620ceb11e6a/content/en/docs/concepts/cluster-administration/addons.md
+    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/concepts/cluster-administration/addons.md
     title: 'Kubernetes website source: concepts/cluster-administration/addons.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/concepts/cluster-administration/addons/
     title: Installing Addons | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: a81f5383d57959d479d946ae3ad2c620ceb11e6a
+source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
 source_path: content/en/docs/concepts/cluster-administration/addons.md
 ---
 
@@ -52,11 +52,6 @@ installation instructions. The list does not try to be exhaustive.
 * [CNI-Genie](https://github.com/cni-genie/CNI-Genie) enables Kubernetes to seamlessly
   connect to a choice of CNI plugins, such as Calico, Canal, Flannel, or Weave.
   CNI-Genie is a [CNCF project at the Sandbox level](https://www.cncf.io/projects/cni-genie/).
-* [Contiv](https://contivpp.io/) provides configurable networking (native L3 using BGP,
-  overlay using vxlan, classic L2, and Cisco-SDN/ACI) for various use cases and a rich
-  policy framework. Contiv project is fully [open sourced](https://github.com/contiv).
-  The [installer](https://github.com/contiv/install) provides both kubeadm and
-  non-kubeadm based installation options.
 * [Contrail](https://www.juniper.net/us/en/products-services/sdn/contrail/contrail-networking/),
   based on [Tungsten Fabric](https://tungsten.io), is an open source, multi-cloud
   network virtualization and policy management platform. Contrail and Tungsten
@@ -78,7 +73,7 @@ installation instructions. The list does not try to be exhaustive.
   is used in both k0s and k3s.
 * [Multus](https://github.com/k8snetworkplumbingwg/multus-cni) is a Multi plugin for
   multiple network support in Kubernetes to support all CNI plugins
-  (e.g. Calico, Cilium, Contiv, Flannel), in addition to SRIOV, DPDK, OVS-DPDK and
+  (e.g. Calico, Cilium, Flannel), in addition to SRIOV, DPDK, OVS-DPDK and
   VPP based workloads in Kubernetes.
 * [OVN-Kubernetes](https://github.com/ovn-org/ovn-kubernetes/) is a networking
   provider for Kubernetes based on [OVN (Open Virtual Network)](https://github.com/ovn-org/ovn/),

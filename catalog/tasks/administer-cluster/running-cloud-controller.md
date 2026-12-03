@@ -4,16 +4,16 @@ title: Cloud Controller Manager Administration
 description: Since cloud providers develop and release at a different pace compared to the Kubernetes project, abstracting the provider-specific code to the `cloud-controller-manager` binary allows cloud vendors to evolve independently from the core Kubernetes code.
 resource: https://kubernetes.io/docs/tasks/administer-cluster/running-cloud-controller/
 tags: [kubernetes, tasks, administer-cluster]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-23T15:56:50Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/a81f5383d57959d479d946ae3ad2c620ceb11e6a/content/en/docs/tasks/administer-cluster/running-cloud-controller.md
+    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/tasks/administer-cluster/running-cloud-controller.md
     title: 'Kubernetes website source: tasks/administer-cluster/running-cloud-controller.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/tasks/administer-cluster/running-cloud-controller/
     title: Cloud Controller Manager Administration | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: a81f5383d57959d479d946ae3ad2c620ceb11e6a
+source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
 source_path: content/en/docs/tasks/administer-cluster/running-cloud-controller.md
 ---
 
@@ -97,7 +97,7 @@ projects in repositories maintained by cloud vendors or by SIGs.
 For providers already in Kubernetes core, you can run the in-tree cloud controller
 manager as a DaemonSet in your cluster, use the following as a guideline:
 
-[`admin/cloud/ccm-example.yaml`](https://github.com/kubernetes/website/blob/a81f5383d57959d479d946ae3ad2c620ceb11e6a/content/en/examples/admin/cloud/ccm-example.yaml)
+[`admin/cloud/ccm-example.yaml`](https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/examples/admin/cloud/ccm-example.yaml)
 
 ```yaml
 # This is an example of how to set up cloud-controller-manager as a Daemonset in your cluster.

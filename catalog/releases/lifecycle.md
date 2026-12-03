@@ -4,19 +4,19 @@ title: Release Lifecycle
 description: Release, maintenance-mode and end-of-life dates of every Kubernetes minor release, and how to derive whether a release is supported, in maintenance mode (security fixes only), or end of life.
 resource: https://kubernetes.io/releases/
 tags: [kubernetes, releases]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-23T15:56:50Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/a81f5383d57959d479d946ae3ad2c620ceb11e6a/data/releases/schedule.yaml
+    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/data/releases/schedule.yaml
     title: 'Kubernetes website source: data/releases/schedule.yaml'
   - id: k8s-docs
     resource: https://kubernetes.io/releases/
     title: Release Lifecycle | Kubernetes documentation
   - id: k8s-eol-data
-    resource: https://github.com/kubernetes/website/blob/a81f5383d57959d479d946ae3ad2c620ceb11e6a/data/releases/eol.yaml
+    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/data/releases/eol.yaml
     title: 'Kubernetes website source: data/releases/eol.yaml'
 kubernetes_version: v1.37
-source_commit: a81f5383d57959d479d946ae3ad2c620ceb11e6a
+source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
 source_path: data/releases/schedule.yaml
 ---
 
@@ -27,7 +27,7 @@ A new minor release ships roughly every four months. Each minor release gets abo
 patch support: 12 months of standard support, then 2 months of maintenance mode, then end of life
 ([support period](/releases/patch-releases.md#support-period)).
 
-The tables are a snapshot of kubernetes/website@a81f5383d579 as of 2026-11-23. They do not state a status.
+The tables are a snapshot of kubernetes/website@72259a5350eb as of 2026-11-30. They do not state a status.
 Derive the status of a release from today's date:
 
 | Status | Condition | Fixes shipped |
@@ -43,15 +43,15 @@ the upstream data is updated after the fact.
 
 | Release | Released | Latest patch | Next patch (target date) | Maintenance mode start | End of life |
 |---|---|---|---|---|---|
-| 1.37 | 2026-08-26 | 1.37.1 | 1.37.2 (2026-10-13) | 2027-08-28 | 2027-10-28 |
-| 1.36 | 2026-04-22 | 1.36.5 | 1.36.6 (2026-10-13) | 2027-04-28 | 2027-06-28 |
-| 1.35 | 2025-12-17 | 1.35.9 | 1.35.10 (2026-10-13) | 2026-12-28 | 2027-02-28 |
-| 1.34 | 2025-08-27 | 1.34.12 | 1.34.13 (2026-10-13) | 2026-08-27 | 2026-10-27 |
+| 1.37 | 2026-08-26 | 1.37.2 | 1.37.3 (2026-11-25) | 2027-08-28 | 2027-10-28 |
+| 1.36 | 2026-04-22 | 1.36.6 | 1.36.7 (2026-11-25) | 2027-04-28 | 2027-06-28 |
+| 1.35 | 2025-12-17 | 1.35.10 | 1.35.11 (2026-11-25) | 2026-12-28 | 2027-02-28 |
 
 ## End-of-life releases
 
 | Release | Final patch | End of life | Note |
 |---|---|---|---|
+| 1.34 | 1.34.13 | 2026-10-27 |  |
 | 1.33 | 1.33.13 | 2026-06-28 |  |
 | 1.32 | 1.32.13 | 2026-02-28 |  |
 | 1.31 | 1.31.14 | 2025-11-11 |  |
@@ -89,10 +89,10 @@ the upstream data is updated after the fact.
 
 | Target date | Cherry-pick deadline |
 |---|---|
-| 2026-10-13 | 2026-10-09 |
-| 2026-11-10 | 2026-11-06 |
-| 2026-12-15 | 2026-12-11 |
+| 2026-11-25 | 2026-11-20 |
+| 2026-12-08 | 2026-12-04 |
 | 2027-01-12 | 2027-01-08 |
+| 2027-02-09 | 2027-02-05 |
 
 ## Next minor release
 

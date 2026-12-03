@@ -4,16 +4,16 @@ title: Node Shutdowns
 description: In a Kubernetes cluster, a node can be shut down in a planned graceful way or unexpectedly because of reasons such as a power outage or something else external.
 resource: https://kubernetes.io/docs/concepts/cluster-administration/node-shutdown/
 tags: [kubernetes, concepts, cluster-administration]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-23T15:56:50Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/a81f5383d57959d479d946ae3ad2c620ceb11e6a/content/en/docs/concepts/cluster-administration/node-shutdown.md
+    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/concepts/cluster-administration/node-shutdown.md
     title: 'Kubernetes website source: concepts/cluster-administration/node-shutdown.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/concepts/cluster-administration/node-shutdown/
     title: Node Shutdowns | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: a81f5383d57959d479d946ae3ad2c620ceb11e6a
+source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
 source_path: content/en/docs/concepts/cluster-administration/node-shutdown.md
 ---
 
@@ -81,7 +81,7 @@ Windows graceful node shutdown can not be cancelled.
 
 If kubelet is not running as a Windows service, it will not be able to set and monitor
 the [Preshutdown](https://learn.microsoft.com/en-us/windows/win32/api/winsvc/ns-winsvc-service_preshutdown_info) event,
-the node will have to go through the [Non-Graceful Node Shutdown](#non-graceful-node-shutdown) procedure mentioned above.
+the node will have to go through the [Non-Graceful Node Shutdown](#non-graceful-node-shutdown) procedure described below.
 
 In the case where the Windows graceful node shutdown feature is enabled, but the kubelet is not
 running as a Windows service, the kubelet will continue running instead of failing. However,
@@ -327,4 +327,4 @@ Learn more about the following:
 - Blog: [Non-Graceful Node Shutdown](https://kubernetes.io/blog/2023/08/16/kubernetes-1-28-non-graceful-node-shutdown-ga/).
 - Cluster Architecture: [Nodes](/concepts/architecture/nodes.md).
 
-For how to shutdown a cluster see [Shutting Down and Restarting Clusters](https://kubernetes.io/docs/task/administer-cluster/cluster-shutdown-and-restart/).
+For how to shutdown a cluster see [Shutting Down and Restarting Clusters](/tasks/administer-cluster/cluster-shutdown-and-restart.md).

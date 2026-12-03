@@ -4,16 +4,16 @@ title: Reserve Compute Resources for System Daemons
 description: Kubernetes nodes can be scheduled to `Capacity`.
 resource: https://kubernetes.io/docs/tasks/administer-cluster/reserve-compute-resources/
 tags: [kubernetes, tasks, administer-cluster]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-23T15:56:50Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/a81f5383d57959d479d946ae3ad2c620ceb11e6a/content/en/docs/tasks/administer-cluster/reserve-compute-resources.md
+    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/tasks/administer-cluster/reserve-compute-resources.md
     title: 'Kubernetes website source: tasks/administer-cluster/reserve-compute-resources.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/tasks/administer-cluster/reserve-compute-resources/
     title: Reserve Compute Resources for System Daemons | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: a81f5383d57959d479d946ae3ad2c620ceb11e6a
+source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
 source_path: content/en/docs/tasks/administer-cluster/reserve-compute-resources.md
 ---
 
@@ -56,6 +56,23 @@ that are available for pods. The scheduler does not over-subscribe
 
 Node Allocatable is exposed as part of `v1.Node` object in the API and as part
 of `kubectl describe node` in the CLI.
+
+The `kubelet` calculates 'Allocatable' by subtracting `kubeReserved`,
+`systemReserved`, and the eviction thresholds from the node's `Capacity`. For
+`memory`, the `kubelet` also subtracts any pre-allocated hugepages, which the
+`kubelet` reports as separate `hugepages-<size>` resources.
+
+**Note:**
+For `memory`, the node's `Capacity` is the `MemTotal` value from
+`/proc/meminfo`, not the physical memory installed in the machine. The kernel
+excludes memory that it reserves at boot, such as the kernel image and
+`crashkernel`, and memory that firmware or hardware claims.
+
+The node's `Capacity` can change when the boot-time reservation changes, which
+also changes 'Allocatable' without any change to `kubeReserved` or
+`systemReserved`. A kernel update can cause a large change. Even a plain reboot
+of the same kernel can change the node's `Capacity` slightly, typically by a few
+kilobytes.
 
 Resources can be reserved for two categories of system daemons in the `kubelet`.
 

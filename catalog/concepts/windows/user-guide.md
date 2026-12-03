@@ -4,16 +4,16 @@ title: Guide for Running Windows Containers in Kubernetes
 description: This page provides a walkthrough for some steps you can follow to run Windows containers using Kubernetes.
 resource: https://kubernetes.io/docs/concepts/windows/user-guide/
 tags: [kubernetes, concepts, windows]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-23T15:56:50Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/a81f5383d57959d479d946ae3ad2c620ceb11e6a/content/en/docs/concepts/windows/user-guide.md
+    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/concepts/windows/user-guide.md
     title: 'Kubernetes website source: concepts/windows/user-guide.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/concepts/windows/user-guide/
     title: Guide for Running Windows Containers in Kubernetes | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: a81f5383d57959d479d946ae3ad2c620ceb11e6a
+source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
 source_path: content/en/docs/concepts/windows/user-guide.md
 ---
 

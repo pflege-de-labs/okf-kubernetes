@@ -4,16 +4,16 @@ title: Metrics for Kubernetes Object States
 description: kube-state-metrics, an add-on agent to generate and expose cluster-level metrics.
 resource: https://kubernetes.io/docs/concepts/cluster-administration/kube-state-metrics/
 tags: [kubernetes, concepts, cluster-administration]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-23T15:56:50Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/a81f5383d57959d479d946ae3ad2c620ceb11e6a/content/en/docs/concepts/cluster-administration/kube-state-metrics.md
+    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/concepts/cluster-administration/kube-state-metrics.md
     title: 'Kubernetes website source: concepts/cluster-administration/kube-state-metrics.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/concepts/cluster-administration/kube-state-metrics/
     title: Metrics for Kubernetes Object States | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: a81f5383d57959d479d946ae3ad2c620ceb11e6a
+source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
 source_path: content/en/docs/concepts/cluster-administration/kube-state-metrics.md
 ---
 
@@ -39,7 +39,7 @@ If you use Prometheus or another tool that uses the same query language, the fol
 count(kube_pod_status_ready{condition="false"}) by (namespace, pod)
 ```
 
-## Example: alerting based on from kube-state-metrics {#example-kube-state-metrics-alert-1}
+## Example: alerting based on kube-state-metrics {#example-kube-state-metrics-alert-1}
 
 Metrics generated from kube-state-metrics also allow for alerting on issues in the cluster.
 

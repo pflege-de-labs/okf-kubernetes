@@ -4,16 +4,16 @@ title: Customizing DNS Service
 description: This page explains how to configure your DNS Pod(s) and customize the DNS resolution process in your cluster.
 resource: https://kubernetes.io/docs/tasks/administer-cluster/dns-custom-nameservers/
 tags: [kubernetes, tasks, administer-cluster]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-23T15:56:50Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/a81f5383d57959d479d946ae3ad2c620ceb11e6a/content/en/docs/tasks/administer-cluster/dns-custom-nameservers.md
+    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/tasks/administer-cluster/dns-custom-nameservers.md
     title: 'Kubernetes website source: tasks/administer-cluster/dns-custom-nameservers.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/tasks/administer-cluster/dns-custom-nameservers/
     title: Customizing DNS Service | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: a81f5383d57959d479d946ae3ad2c620ceb11e6a
+source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
 source_path: content/en/docs/tasks/administer-cluster/dns-custom-nameservers.md
 min_kubernetes_server_version: v1.12
 ---

@@ -4,16 +4,16 @@ title: Compute, Storage, and Networking Extensions
 description: This section covers extensions to your cluster that do not come as part as Kubernetes itself.
 resource: https://kubernetes.io/docs/concepts/extend-kubernetes/compute-storage-net/
 tags: [kubernetes, concepts, extend-kubernetes]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-23T15:56:50Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/a81f5383d57959d479d946ae3ad2c620ceb11e6a/content/en/docs/concepts/extend-kubernetes/compute-storage-net/_index.md
+    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/concepts/extend-kubernetes/compute-storage-net/_index.md
     title: 'Kubernetes website source: concepts/extend-kubernetes/compute-storage-net/_index.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/concepts/extend-kubernetes/compute-storage-net/
     title: Compute, Storage, and Networking Extensions | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: a81f5383d57959d479d946ae3ad2c620ceb11e6a
+source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
 source_path: content/en/docs/concepts/extend-kubernetes/compute-storage-net/_index.md
 ---
 

@@ -4,16 +4,16 @@ title: Install and Set Up kubectl on Windows
 description: You must use a kubectl version that is within one minor version difference of your cluster.
 resource: https://kubernetes.io/docs/tasks/tools/install-kubectl-windows/
 tags: [kubernetes, tasks, tools]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-23T15:56:50Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/a81f5383d57959d479d946ae3ad2c620ceb11e6a/content/en/docs/tasks/tools/install-kubectl-windows.md
+    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/tasks/tools/install-kubectl-windows.md
     title: 'Kubernetes website source: tasks/tools/install-kubectl-windows.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/tasks/tools/install-kubectl-windows/
     title: Install and Set Up kubectl on Windows | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: a81f5383d57959d479d946ae3ad2c620ceb11e6a
+source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
 source_path: content/en/docs/tasks/tools/install-kubectl-windows.md
 ---
 
@@ -47,7 +47,7 @@ The following methods exist for installing kubectl on Windows:
      If you have `curl` installed, use this command:
 
      ```powershell
-     curl.exe -LO "https://dl.k8s.io/release/v1.37.1/bin/windows/amd64/kubectl.exe"
+     curl.exe -LO "https://dl.k8s.io/release/v1.37.2/bin/windows/amd64/kubectl.exe"
      ```
 
    **Note:**
@@ -60,7 +60,7 @@ The following methods exist for installing kubectl on Windows:
    Download the `kubectl` checksum file:
 
    ```powershell
-   curl.exe -LO "https://dl.k8s.io/v1.37.1/bin/windows/amd64/kubectl.exe.sha256"
+   curl.exe -LO "https://dl.k8s.io/v1.37.2/bin/windows/amd64/kubectl.exe.sha256"
    ```
 
    Validate the `kubectl` binary against the checksum file:
@@ -247,7 +247,7 @@ For more info, visit [migrate to non deprecated apis](/reference/using-api/depre
 1. Download the latest release with the command:
 
    ```powershell
-   curl.exe -LO "https://dl.k8s.io/release/v1.37.1/bin/windows/amd64/kubectl-convert.exe"
+   curl.exe -LO "https://dl.k8s.io/release/v1.37.2/bin/windows/amd64/kubectl-convert.exe"
    ```
 
 1. Validate the binary (optional).
@@ -255,7 +255,7 @@ For more info, visit [migrate to non deprecated apis](/reference/using-api/depre
    Download the `kubectl-convert` checksum file:
 
    ```powershell
-   curl.exe -LO "https://dl.k8s.io/v1.37.1/bin/windows/amd64/kubectl-convert.exe.sha256"
+   curl.exe -LO "https://dl.k8s.io/v1.37.2/bin/windows/amd64/kubectl-convert.exe.sha256"
    ```
 
    Validate the `kubectl-convert` binary against the checksum file:
