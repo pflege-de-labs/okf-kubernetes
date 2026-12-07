@@ -4,16 +4,16 @@ title: Volumes
 description: Kubernetes volumes provide a way for containers in a Pod to access and share data via the filesystem.
 resource: https://kubernetes.io/docs/concepts/storage/volumes/
 tags: [kubernetes, concepts, storage]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/concepts/storage/volumes.md
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/docs/concepts/storage/volumes.md
     title: 'Kubernetes website source: concepts/storage/volumes.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/concepts/storage/volumes/
     title: Volumes | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: content/en/docs/concepts/storage/volumes.md
 ---
 
@@ -613,7 +613,7 @@ The allowed values are:
   if the feature is not supported by the kernel or the runtime class.
 
 Example:
-[`storage/rro.yaml`](https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/examples/storage/rro.yaml)
+[`storage/rro.yaml`](https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/examples/storage/rro.yaml)
 
 ```yaml
 apiVersion: v1

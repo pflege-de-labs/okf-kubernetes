@@ -4,16 +4,16 @@ title: HostAliases
 description: A HostAliases is a mapping between the IP address and hostname to be injected into a Pod's hosts file.
 resource: https://kubernetes.io/docs/reference/glossary/?all=true#term-host-aliases
 tags: [kubernetes, reference, glossary, operation]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/reference/glossary/host-aliases.md
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/docs/reference/glossary/host-aliases.md
     title: 'Kubernetes website source: reference/glossary/host-aliases.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/reference/glossary/?all=true#term-host-aliases
     title: HostAliases | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: content/en/docs/reference/glossary/host-aliases.md
 ---
 

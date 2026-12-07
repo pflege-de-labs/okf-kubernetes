@@ -4,16 +4,16 @@ title: PodGroup Scheduling Policies
 description: Every PodGroup must declare a scheduling policy in its `spec.schedulingPolicy` field.
 resource: https://kubernetes.io/docs/concepts/workloads/workload-api/policies/
 tags: [kubernetes, concepts, workloads]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/concepts/workloads/workload-api/policies.md
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/docs/concepts/workloads/workload-api/policies.md
     title: 'Kubernetes website source: concepts/workloads/workload-api/policies.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/concepts/workloads/workload-api/policies/
     title: PodGroup Scheduling Policies | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: content/en/docs/concepts/workloads/workload-api/policies.md
 ---
 

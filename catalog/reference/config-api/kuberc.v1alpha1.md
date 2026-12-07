@@ -4,16 +4,16 @@ title: kuberc (v1alpha1)
 description: This is especially useful, when user doesn't want to explicitly set flags each time.</p> </td> </tr> <tr><td><code>aliases</code> <B>[Required]</B><br/> <a href="#kubectl-config-k8s-io-v1alpha1-AliasOverride"><code>[]AliasOverride</code></a> </td> <td> <p>aliases allow defining command aliases fo...
 resource: https://kubernetes.io/docs/reference/config-api/kuberc.v1alpha1/
 tags: [kubernetes, reference, config-api]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/reference/config-api/kuberc.v1alpha1.md
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/docs/reference/config-api/kuberc.v1alpha1.md
     title: 'Kubernetes website source: reference/config-api/kuberc.v1alpha1.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/reference/config-api/kuberc.v1alpha1/
     title: kuberc (v1alpha1) | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: content/en/docs/reference/config-api/kuberc.v1alpha1.md
 ---
 

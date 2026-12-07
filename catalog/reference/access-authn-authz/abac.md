@@ -4,16 +4,16 @@ title: Using ABAC Authorization
 description: Attribute-based access control (ABAC) defines an access control paradigm whereby access rights are granted to users through the use of policies which combine attributes together.
 resource: https://kubernetes.io/docs/reference/access-authn-authz/abac/
 tags: [kubernetes, reference, access-authn-authz]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/reference/access-authn-authz/abac.md
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/docs/reference/access-authn-authz/abac.md
     title: 'Kubernetes website source: reference/access-authn-authz/abac.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/reference/access-authn-authz/abac/
     title: Using ABAC Authorization | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: content/en/docs/reference/access-authn-authz/abac.md
 ---
 
@@ -146,7 +146,7 @@ kubectl --v=8 version
     {"apiVersion": "abac.authorization.kubernetes.io/v1beta1", "kind": "Policy", "spec": {"group": "system:unauthenticated", "readonly": true, "nonResourcePath": "*"}}
    ```
 
-[Complete file example](https://releases.k8s.io/v1.37.2/pkg/auth/authorizer/abac/example_policy_file.jsonl)
+[Complete file example](https://releases.k8s.io/v1.37.3/pkg/auth/authorizer/abac/example_policy_file.jsonl)
 
 ## A quick note on service accounts
 

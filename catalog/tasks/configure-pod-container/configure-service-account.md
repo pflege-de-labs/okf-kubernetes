@@ -4,16 +4,16 @@ title: Configure Service Accounts for Pods
 description: Kubernetes offers two distinct ways for clients that run within your cluster, or that otherwise have a relationship to your cluster's control plane to authenticate to the API server.
 resource: https://kubernetes.io/docs/tasks/configure-pod-container/configure-service-account/
 tags: [kubernetes, tasks, configure-pod-container]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/tasks/configure-pod-container/configure-service-account.md
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/docs/tasks/configure-pod-container/configure-service-account.md
     title: 'Kubernetes website source: tasks/configure-pod-container/configure-service-account.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/tasks/configure-pod-container/configure-service-account/
     title: Configure Service Accounts for Pods | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: content/en/docs/tasks/configure-pod-container/configure-service-account.md
 ---
 
@@ -326,7 +326,8 @@ Next, verify it has been created. For example:
 
 ### Add image pull secret to service account
 
-Next, modify the default service account for the namespace to use this Secret as an imagePullSecret.
+The following patch replaces the default ServiceAccount’s entire `imagePullSecrets` list.
+Include any existing entries that you want new Pods to inherit.
 
 ```shell
 kubectl patch serviceaccount default -p '{"imagePullSecrets": [{"name": "myregistrykey"}]}'
@@ -377,10 +378,10 @@ ServiceAccount, the new Pod has its `spec.imagePullSecrets` field set automatica
 
 ```shell
 kubectl run nginx --image=<registry name>/nginx --restart=Never
-kubectl get pod nginx -o=jsonpath='{.spec.imagePullSecrets[0].name}{"\n"}'
+kubectl get pod nginx -o=jsonpath='{.spec.imagePullSecrets[*].name}{"\n"}'
 ```
 
-The output is:
+If `myregistrykey` is the only entry, the output is:
 
 ```
 myregistrykey
@@ -469,7 +470,7 @@ The JSON payload of this token follows a well defined schema - an example payloa
 To provide a Pod with a token with an audience of `vault` and a validity duration
 of two hours, you could define a Pod manifest that is similar to:
 
-[`pods/pod-projected-svc-token.yaml`](https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/examples/pods/pod-projected-svc-token.yaml)
+[`pods/pod-projected-svc-token.yaml`](https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/examples/pods/pod-projected-svc-token.yaml)
 
 ```yaml
 apiVersion: v1

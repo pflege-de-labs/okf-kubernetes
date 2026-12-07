@@ -4,16 +4,16 @@ title: Running Pods on Only Some Nodes
 description: This page demonstrates how can you run Pods on only some Nodes as part of a DaemonSet
 resource: https://kubernetes.io/docs/tasks/manage-daemon/pods-some-nodes/
 tags: [kubernetes, tasks, manage-daemon]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/tasks/manage-daemon/pods-some-nodes.md
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/docs/tasks/manage-daemon/pods-some-nodes.md
     title: 'Kubernetes website source: tasks/manage-daemon/pods-some-nodes.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/tasks/manage-daemon/pods-some-nodes/
     title: Running Pods on Only Some Nodes | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: content/en/docs/tasks/manage-daemon/pods-some-nodes.md
 ---
 
@@ -54,7 +54,7 @@ Let's create a [DaemonSet](/reference/glossary/daemonset.md) which will provisio
 Next, use a `nodeSelector` to ensure that the DaemonSet only runs Pods on nodes
 with the `ssd` label set to `"true"`.
 
-[`controllers/daemonset-label-selector.yaml`](https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/examples/controllers/daemonset-label-selector.yaml)
+[`controllers/daemonset-label-selector.yaml`](https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/examples/controllers/daemonset-label-selector.yaml)
 
 ```yaml
 apiVersion: apps/v1

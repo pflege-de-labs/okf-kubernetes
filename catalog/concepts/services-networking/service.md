@@ -4,16 +4,16 @@ title: Service
 description: Expose an application running in your cluster behind a single outward-facing endpoint, even when the workload is split across multiple backends.
 resource: https://kubernetes.io/docs/concepts/services-networking/service/
 tags: [kubernetes, concepts, services-networking]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/concepts/services-networking/service.md
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/docs/concepts/services-networking/service.md
     title: 'Kubernetes website source: concepts/services-networking/service.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/concepts/services-networking/service/
     title: Service | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: content/en/docs/concepts/services-networking/service.md
 ---
 
@@ -107,7 +107,7 @@ For example, suppose you have a set of Pods that each listen on TCP port 9376
 and are labelled as `app.kubernetes.io/name=MyApp`. You can define a Service to
 publish that TCP listener:
 
-[`service/simple-service.yaml`](https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/examples/service/simple-service.yaml)
+[`service/simple-service.yaml`](https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/examples/service/simple-service.yaml)
 
 ```yaml
 apiVersion: v1

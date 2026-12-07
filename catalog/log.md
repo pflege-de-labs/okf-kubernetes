@@ -1,5 +1,8 @@
 # Catalog Update Log
 
+## 2026-12-07
+* **Update**: Regenerated concepts, tasks, reference and releases from kubernetes/website@1a529eb007f2 (Kubernetes v1.37) with `cmd/okfgen`.
+
 ## 2026-11-30
 * **Update**: Regenerated concepts, tasks, reference and releases from kubernetes/website@72259a5350eb (Kubernetes v1.37) with `cmd/okfgen`.
 

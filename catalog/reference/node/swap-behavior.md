@@ -4,16 +4,16 @@ title: Linux Node Swap Behaviors
 description: 'To allow Kubernetes workloads to use swap, on a Linux node, you must disable the kubelet''s default behavior of failing when swap is detected, and specify memory-swap behavior as `LimitedSwap`:'
 resource: https://kubernetes.io/docs/reference/node/swap-behavior/
 tags: [kubernetes, reference, node]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/reference/node/swap-behavior.md
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/docs/reference/node/swap-behavior.md
     title: 'Kubernetes website source: reference/node/swap-behavior.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/reference/node/swap-behavior/
     title: Linux Node Swap Behaviors | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: content/en/docs/reference/node/swap-behavior.md
 ---
 

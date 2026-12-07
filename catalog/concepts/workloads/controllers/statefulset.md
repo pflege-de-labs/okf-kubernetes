@@ -4,16 +4,16 @@ title: StatefulSets
 description: A StatefulSet runs a group of Pods, and maintains a sticky identity for each of those Pods. This is useful for managing applications that need persistent storage or a stable, unique network identity.
 resource: https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/
 tags: [kubernetes, concepts, workloads]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/concepts/workloads/controllers/statefulset.md
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/docs/concepts/workloads/controllers/statefulset.md
     title: 'Kubernetes website source: concepts/workloads/controllers/statefulset.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/
     title: StatefulSets | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: content/en/docs/concepts/workloads/controllers/statefulset.md
 ---
 
@@ -69,7 +69,7 @@ that provides a set of stateless replicas.
 
 The example below demonstrates the components of a StatefulSet.
 
-[`controllers/statefulset.yaml`](https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/examples/controllers/statefulset.yaml)
+[`controllers/statefulset.yaml`](https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/examples/controllers/statefulset.yaml)
 
 ```yaml
 apiVersion: v1

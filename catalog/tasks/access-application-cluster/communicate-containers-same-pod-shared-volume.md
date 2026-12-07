@@ -4,16 +4,16 @@ title: Communicate Between Containers in the Same Pod Using a Shared Volume
 description: This page shows how to use a Volume to communicate between two Containers running in the same Pod.
 resource: https://kubernetes.io/docs/tasks/access-application-cluster/communicate-containers-same-pod-shared-volume/
 tags: [kubernetes, tasks, access-application-cluster]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/tasks/access-application-cluster/communicate-containers-same-pod-shared-volume.md
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/docs/tasks/access-application-cluster/communicate-containers-same-pod-shared-volume.md
     title: 'Kubernetes website source: tasks/access-application-cluster/communicate-containers-same-pod-shared-volume.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/tasks/access-application-cluster/communicate-containers-same-pod-shared-volume/
     title: Communicate Between Containers in the Same Pod Using a Shared Volume | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: content/en/docs/tasks/access-application-cluster/communicate-containers-same-pod-shared-volume.md
 ---
 
@@ -42,7 +42,7 @@ In this exercise, you create a Pod that runs two Containers. The two containers
 share a Volume that they can use to communicate. Here is the configuration file
 for the Pod:
 
-[`pods/two-container-pod.yaml`](https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/examples/pods/two-container-pod.yaml)
+[`pods/two-container-pod.yaml`](https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/examples/pods/two-container-pod.yaml)
 
 ```yaml
 apiVersion: v1

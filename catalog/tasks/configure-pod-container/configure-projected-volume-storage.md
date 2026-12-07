@@ -4,16 +4,16 @@ title: Configure a Pod to Use a Projected Volume for Storage
 description: This page shows how to use a `projected` Volume to mount several existing volume sources into the same directory.
 resource: https://kubernetes.io/docs/tasks/configure-pod-container/configure-projected-volume-storage/
 tags: [kubernetes, tasks, configure-pod-container]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/tasks/configure-pod-container/configure-projected-volume-storage.md
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/docs/tasks/configure-pod-container/configure-projected-volume-storage.md
     title: 'Kubernetes website source: tasks/configure-pod-container/configure-projected-volume-storage.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/tasks/configure-pod-container/configure-projected-volume-storage/
     title: Configure a Pod to Use a Projected Volume for Storage | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: content/en/docs/tasks/configure-pod-container/configure-projected-volume-storage.md
 ---
 
@@ -44,7 +44,7 @@ In this exercise, you create username and password [Secrets](/reference/glossary
 
 Here is the configuration file for the Pod:
 
-[`pods/storage/projected.yaml`](https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/examples/pods/storage/projected.yaml)
+[`pods/storage/projected.yaml`](https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/examples/pods/storage/projected.yaml)
 
 ```yaml
 apiVersion: v1

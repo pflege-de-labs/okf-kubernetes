@@ -4,16 +4,16 @@ title: kubeadm Configuration (v1beta3)
 description: This version improves on the v1beta2 format by fixing some minor issues and adding a few new fields.</p> <p>A list of changes since v1beta2:</p> <ul> <li>The deprecated &quot;ClusterConfiguration.useHyperKubeImage&quot; field has been removed.
 resource: https://kubernetes.io/docs/reference/config-api/kubeadm-config.v1beta3/
 tags: [kubernetes, reference, config-api]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/reference/config-api/kubeadm-config.v1beta3.md
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/docs/reference/config-api/kubeadm-config.v1beta3.md
     title: 'Kubernetes website source: reference/config-api/kubeadm-config.v1beta3.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/reference/config-api/kubeadm-config.v1beta3/
     title: kubeadm Configuration (v1beta3) | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: content/en/docs/reference/config-api/kubeadm-config.v1beta3.md
 ---
 

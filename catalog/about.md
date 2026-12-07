@@ -1,22 +1,22 @@
 ---
 type: reference
 title: 'About this bundle: Kubernetes v1.37'
-description: This bundle documents Kubernetes v1.37 (kubernetes/website@72259a5350eb); how to apply it to clusters running other versions.
+description: This bundle documents Kubernetes v1.37 (kubernetes/website@1a529eb007f2); how to apply it to clusters running other versions.
 tags: [kubernetes, about]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/hugo.toml
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/hugo.toml
     title: 'Kubernetes website source: hugo.toml'
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: hugo.toml
 ---
 
 # About this bundle: Kubernetes v1.37
 
-This bundle documents **Kubernetes v1.37** (latest patch release 1.37.2 per the upstream schedule data).
-It was generated from [kubernetes/website@72259a5350eb](https://github.com/kubernetes/website/tree/72259a5350eb751dc8c529f1f79df43205f987bd), as of 2026-11-30.
+This bundle documents **Kubernetes v1.37** (latest patch release 1.37.3 per the upstream schedule data).
+It was generated from [kubernetes/website@1a529eb007f2](https://github.com/kubernetes/website/tree/1a529eb007f229af0261883815156abdab496655), as of 2026-12-07.
 
 Every page describes the behavior of v1.37. Before applying it to a cluster, compare v1.37 with
 the cluster's version (`kubectl version`):

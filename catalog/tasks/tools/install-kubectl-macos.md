@@ -4,16 +4,16 @@ title: Install and Set Up kubectl on macOS
 description: You must use a kubectl version that is within one minor version difference of your cluster.
 resource: https://kubernetes.io/docs/tasks/tools/install-kubectl-macos/
 tags: [kubernetes, tasks, tools]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/tasks/tools/install-kubectl-macos.md
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/docs/tasks/tools/install-kubectl-macos.md
     title: 'Kubernetes website source: tasks/tools/install-kubectl-macos.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/tasks/tools/install-kubectl-macos/
     title: Install and Set Up kubectl on macOS | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: content/en/docs/tasks/tools/install-kubectl-macos.md
 ---
 
@@ -61,16 +61,16 @@ The following methods exist for installing kubectl on macOS:
    To download a specific version, replace the `$(curl -L -s https://dl.k8s.io/release/stable.txt)`
    portion of the command with the specific version.
 
-   For example, to download version 1.37.2 on Intel macOS, type:
+   For example, to download version 1.37.3 on Intel macOS, type:
 
    ```bash
-   curl -LO "https://dl.k8s.io/release/v1.37.2/bin/darwin/amd64/kubectl"
+   curl -LO "https://dl.k8s.io/release/v1.37.3/bin/darwin/amd64/kubectl"
    ```
 
    And for macOS on Apple Silicon, type:
 
    ```bash
-   curl -LO "https://dl.k8s.io/release/v1.37.2/bin/darwin/arm64/kubectl"
+   curl -LO "https://dl.k8s.io/release/v1.37.3/bin/darwin/arm64/kubectl"
    ```
 
    

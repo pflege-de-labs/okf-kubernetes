@@ -4,16 +4,16 @@ title: Resource Bin Packing
 description: This article applies to resource bin packing in context of scheduling of a single pod.
 resource: https://kubernetes.io/docs/concepts/scheduling-eviction/resource-bin-packing/
 tags: [kubernetes, concepts, scheduling-eviction]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/concepts/scheduling-eviction/resource-bin-packing.md
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/docs/concepts/scheduling-eviction/resource-bin-packing.md
     title: 'Kubernetes website source: concepts/scheduling-eviction/resource-bin-packing.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/concepts/scheduling-eviction/resource-bin-packing/
     title: Resource Bin Packing | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: content/en/docs/concepts/scheduling-eviction/resource-bin-packing.md
 ---
 

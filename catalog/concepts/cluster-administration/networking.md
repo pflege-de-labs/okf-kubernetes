@@ -4,16 +4,16 @@ title: Cluster Networking
 description: Networking is a central part of Kubernetes, but it can be challenging to understand exactly how it is expected to work.
 resource: https://kubernetes.io/docs/concepts/cluster-administration/networking/
 tags: [kubernetes, concepts, cluster-administration]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/concepts/cluster-administration/networking.md
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/docs/concepts/cluster-administration/networking.md
     title: 'Kubernetes website source: concepts/cluster-administration/networking.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/concepts/cluster-administration/networking/
     title: Cluster Networking | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: content/en/docs/concepts/cluster-administration/networking.md
 ---
 

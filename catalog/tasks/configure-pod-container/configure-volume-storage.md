@@ -4,16 +4,16 @@ title: Configure a Pod to Use a Volume for Storage
 description: This page shows how to configure a Pod to use a Volume for storage.
 resource: https://kubernetes.io/docs/tasks/configure-pod-container/configure-volume-storage/
 tags: [kubernetes, tasks, configure-pod-container]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/tasks/configure-pod-container/configure-volume-storage.md
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/docs/tasks/configure-pod-container/configure-volume-storage.md
     title: 'Kubernetes website source: tasks/configure-pod-container/configure-volume-storage.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/tasks/configure-pod-container/configure-volume-storage/
     title: Configure a Pod to Use a Volume for Storage | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: content/en/docs/tasks/configure-pod-container/configure-volume-storage.md
 ---
 
@@ -47,7 +47,7 @@ Volume of type
 that lasts for the life of the Pod, even if the Container terminates and
 restarts. Here is the configuration file for the Pod:
 
-[`pods/storage/redis.yaml`](https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/examples/pods/storage/redis.yaml)
+[`pods/storage/redis.yaml`](https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/examples/pods/storage/redis.yaml)
 
 ```yaml
 apiVersion: v1

@@ -4,16 +4,16 @@ title: Horizontal Pod Autoscaler
 description: Object that automatically scales the number of pod replicas based on targeted resource utilization or custom metric targets.
 resource: https://kubernetes.io/docs/reference/glossary/?all=true#term-horizontal-pod-autoscaler
 tags: [kubernetes, reference, glossary, operation]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/reference/glossary/horizontal-pod-autoscaler.md
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/docs/reference/glossary/horizontal-pod-autoscaler.md
     title: 'Kubernetes website source: reference/glossary/horizontal-pod-autoscaler.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/reference/glossary/?all=true#term-horizontal-pod-autoscaler
     title: Horizontal Pod Autoscaler | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: content/en/docs/reference/glossary/horizontal-pod-autoscaler.md
 ---
 

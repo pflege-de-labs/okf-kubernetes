@@ -4,16 +4,16 @@ title: Disruptions
 description: This guide is for application owners who want to build highly available applications, and thus need to understand what types of disruptions can happen to Pods.
 resource: https://kubernetes.io/docs/concepts/workloads/pods/disruptions/
 tags: [kubernetes, concepts, workloads]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/concepts/workloads/pods/disruptions.md
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/docs/concepts/workloads/pods/disruptions.md
     title: 'Kubernetes website source: concepts/workloads/pods/disruptions.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/concepts/workloads/pods/disruptions/
     title: Disruptions | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: content/en/docs/concepts/workloads/pods/disruptions.md
 ---
 
@@ -128,6 +128,13 @@ then the Eviction API will allow voluntary disruption of one (but not two) pods 
 
 The group of pods that comprise the application is specified using a label selector, the same
 as the one used by the application's controller (deployment, stateful-set, etc).
+
+**Caution:**
+Do not configure PodDisruptionBudgets so that the same Pod matches more than one PDB.
+The eviction API rejects eviction of a Pod covered by multiple PDBs. Overlapping selectors
+are unsupported for ongoing protection; see
+[Arbitrary workloads and arbitrary selectors](/tasks/run-application/configure-pdb.md#arbitrary-controllers-and-selectors)
+for the temporary overlap used when migrating between PDBs.
 
 The "intended" number of pods is computed from the `.spec.replicas` of the workload resource
 that is managing those pods. The control plane discovers the owning workload resource by
