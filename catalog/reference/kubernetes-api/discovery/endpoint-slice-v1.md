@@ -4,16 +4,16 @@ title: EndpointSlice
 description: EndpointSlice represents a set of service endpoints. Most EndpointSlices are created by the EndpointSlice controller to represent the Pods selected by Service objects. For a given service there may be multiple EndpointSlice objects which must be joined to produce the full set of endpoints; you can find all of the slices for a given service by listing EndpointSlices in the service&#39;s namespace whose `kubernetes.io/service-name` label contains the service&#39;s name.
 resource: https://kubernetes.io/docs/reference/kubernetes-api/discovery/endpoint-slice-v1/
 tags: [kubernetes, reference, kubernetes-api]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/reference/kubernetes-api/discovery/endpoint-slice-v1.md
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/docs/reference/kubernetes-api/discovery/endpoint-slice-v1.md
     title: 'Kubernetes website source: reference/kubernetes-api/discovery/endpoint-slice-v1.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/reference/kubernetes-api/discovery/endpoint-slice-v1/
     title: EndpointSlice | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: content/en/docs/reference/kubernetes-api/discovery/endpoint-slice-v1.md
 api_metadata:
   apiVersion: discovery.k8s.io/v1

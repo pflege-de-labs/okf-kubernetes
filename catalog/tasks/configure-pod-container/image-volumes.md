@@ -4,16 +4,16 @@ title: Use an Image Volume With a Pod
 description: This page shows how to configure a pod using image volumes.
 resource: https://kubernetes.io/docs/tasks/configure-pod-container/image-volumes/
 tags: [kubernetes, tasks, configure-pod-container]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/tasks/configure-pod-container/image-volumes.md
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/docs/tasks/configure-pod-container/image-volumes.md
     title: 'Kubernetes website source: tasks/configure-pod-container/image-volumes.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/tasks/configure-pod-container/image-volumes/
     title: Use an Image Volume With a Pod | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: content/en/docs/tasks/configure-pod-container/image-volumes.md
 min_kubernetes_server_version: v1.31
 ---
@@ -46,7 +46,7 @@ or you can use one of these Kubernetes playgrounds:
 An image volume for a pod is enabled by setting the `volumes[*].image` field of `.spec`
 to a valid reference and consuming it in the `volumeMounts` of the container. For example:
 
-[`pods/image-volumes.yaml`](https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/examples/pods/image-volumes.yaml)
+[`pods/image-volumes.yaml`](https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/examples/pods/image-volumes.yaml)
 
 ```yaml
 apiVersion: v1
@@ -104,6 +104,13 @@ spec:
    2
    ```
 
+1. Exit the container shell with `exit`, then delete the Pod from your terminal.
+   The next example uses the same Pod name with a different volume mount.
+
+   ```shell
+   kubectl delete pod image-volume
+   ```
+
 ## Use `subPath` (or `subPathExpr`)
 
 It is possible to utilize
@@ -111,7 +118,7 @@ It is possible to utilize
 [`subPathExpr`](/concepts/storage/volumes.md#using-subpath-expanded-environment)
 from Kubernetes v1.33 when using the image volume feature.
 
-[`pods/image-volumes-subpath.yaml`](https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/examples/pods/image-volumes-subpath.yaml)
+[`pods/image-volumes-subpath.yaml`](https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/examples/pods/image-volumes-subpath.yaml)
 
 ```yaml
 apiVersion: v1

@@ -4,16 +4,16 @@ title: Coarse Parallel Processing Using a Work Queue
 description: In this example, you will run a Kubernetes Job with multiple parallel worker processes.
 resource: https://kubernetes.io/docs/tasks/job/coarse-parallel-processing-work-queue/
 tags: [kubernetes, tasks, job]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/tasks/job/coarse-parallel-processing-work-queue.md
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/docs/tasks/job/coarse-parallel-processing-work-queue.md
     title: 'Kubernetes website source: tasks/job/coarse-parallel-processing-work-queue.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/tasks/job/coarse-parallel-processing-work-queue/
     title: Coarse Parallel Processing Using a Work Queue | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: content/en/docs/tasks/job/coarse-parallel-processing-work-queue.md
 ---
 
@@ -215,7 +215,7 @@ The job will use the `amqp-consume` utility to read the message
 from the queue and run the actual work.  Here is a very simple
 example program:
 
-[`application/job/rabbitmq/worker.py`](https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/examples/application/job/rabbitmq/worker.py)
+[`application/job/rabbitmq/worker.py`](https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/examples/application/job/rabbitmq/worker.py)
 
 ```python
 #!/usr/bin/env python
@@ -260,7 +260,7 @@ Here is a manifest for a Job.  You'll need to make a copy of the Job manifest
 (call it `./job.yaml`),
 and edit the name of the container image to match the name you used.
 
-[`application/job/rabbitmq/job.yaml`](https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/examples/application/job/rabbitmq/job.yaml)
+[`application/job/rabbitmq/job.yaml`](https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/examples/application/job/rabbitmq/job.yaml)
 
 ```yaml
 apiVersion: batch/v1

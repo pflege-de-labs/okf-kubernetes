@@ -4,16 +4,16 @@ title: LeaseCandidate
 description: LeaseCandidate defines a candidate for a Lease object. Candidates are created such that coordinated leader election will pick the best leader from the list of candidates.
 resource: https://kubernetes.io/docs/reference/kubernetes-api/coordination/lease-candidate-v1beta1/
 tags: [kubernetes, reference, kubernetes-api]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/reference/kubernetes-api/coordination/lease-candidate-v1beta1.md
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/docs/reference/kubernetes-api/coordination/lease-candidate-v1beta1.md
     title: 'Kubernetes website source: reference/kubernetes-api/coordination/lease-candidate-v1beta1.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/reference/kubernetes-api/coordination/lease-candidate-v1beta1/
     title: LeaseCandidate | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: content/en/docs/reference/kubernetes-api/coordination/lease-candidate-v1beta1.md
 api_metadata:
   apiVersion: coordination.k8s.io/v1beta1

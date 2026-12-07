@@ -4,16 +4,16 @@ title: Auditing
 description: Kubernetes _auditing_ provides a security-relevant, chronological set of records documenting the sequence of actions in a cluster.
 resource: https://kubernetes.io/docs/tasks/debug/debug-cluster/audit/
 tags: [kubernetes, tasks, debug]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/tasks/debug/debug-cluster/audit.md
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/docs/tasks/debug/debug-cluster/audit.md
     title: 'Kubernetes website source: tasks/debug/debug-cluster/audit.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/tasks/debug/debug-cluster/audit/
     title: Auditing | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: content/en/docs/tasks/debug/debug-cluster/audit.md
 ---
 
@@ -88,7 +88,7 @@ A policy with no (0) rules is treated as illegal.
 
 Below is an example audit policy file:
 
-[`audit/audit-policy.yaml`](https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/examples/audit/audit-policy.yaml)
+[`audit/audit-policy.yaml`](https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/examples/audit/audit-policy.yaml)
 
 ```yaml
 apiVersion: audit.k8s.io/v1 # This is required.

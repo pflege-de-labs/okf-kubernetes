@@ -4,16 +4,16 @@ title: Running Automated Tasks with a CronJob
 description: This page shows how to run automated tasks using Kubernetes CronJob object.
 resource: https://kubernetes.io/docs/tasks/job/automated-tasks-with-cron-jobs/
 tags: [kubernetes, tasks, job]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/tasks/job/automated-tasks-with-cron-jobs.md
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/docs/tasks/job/automated-tasks-with-cron-jobs.md
     title: 'Kubernetes website source: tasks/job/automated-tasks-with-cron-jobs.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/tasks/job/automated-tasks-with-cron-jobs/
     title: Running Automated Tasks with a CronJob | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: content/en/docs/tasks/job/automated-tasks-with-cron-jobs.md
 min_kubernetes_server_version: v1.21
 ---
@@ -39,7 +39,7 @@ or you can use one of these Kubernetes playgrounds:
 Cron jobs require a config file.
 Here is a manifest for a CronJob that runs a simple demonstration task every minute:
 
-[`application/job/cronjob.yaml`](https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/examples/application/job/cronjob.yaml)
+[`application/job/cronjob.yaml`](https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/examples/application/job/cronjob.yaml)
 
 ```yaml
 apiVersion: batch/v1

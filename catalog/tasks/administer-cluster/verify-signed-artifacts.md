@@ -4,16 +4,16 @@ title: Verify Signed Kubernetes Artifacts
 description: 'You will need to have the following tools installed:'
 resource: https://kubernetes.io/docs/tasks/administer-cluster/verify-signed-artifacts/
 tags: [kubernetes, tasks, administer-cluster]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/tasks/administer-cluster/verify-signed-artifacts.md
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/docs/tasks/administer-cluster/verify-signed-artifacts.md
     title: 'Kubernetes website source: tasks/administer-cluster/verify-signed-artifacts.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/tasks/administer-cluster/verify-signed-artifacts/
     title: Verify Signed Kubernetes Artifacts | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: content/en/docs/tasks/administer-cluster/verify-signed-artifacts.md
 min_kubernetes_server_version: v1.26
 ---
@@ -37,7 +37,7 @@ standalone binaries) by using cosign's keyless signing. To verify a particular
 binary, retrieve it together with its signature and certificate:
 
 ```bash
-URL=https://dl.k8s.io/release/v1.37.2/bin/linux/amd64
+URL=https://dl.k8s.io/release/v1.37.3/bin/linux/amd64
 BINARY=kubectl
 
 FILES=(
@@ -83,7 +83,7 @@ from.
 Retrieve the provenance together with the artifact that you want to check:
 
 ```shell
-URL=https://dl.k8s.io/release/v1.37.2
+URL=https://dl.k8s.io/release/v1.37.3
 
 curl -sSfL --retry 3 --retry-delay 3 "$URL/provenance.json" -o provenance.json
 curl -sSfL --retry 3 --retry-delay 3 "$URL/bin/linux/amd64/kubectl" -o kubectl
@@ -115,7 +115,7 @@ jq -r '.dsseEnvelope.payload | @base64d | fromjson
 The output is similar to this:
 
 ```console
-git+https://github.com/kubernetes/kubernetes@refs/tags/v1.37.2 6575724b63e50cd5dd454e774bc293c6de1e4e12
+git+https://github.com/kubernetes/kubernetes@refs/tags/v1.37.3 6575724b63e50cd5dd454e774bc293c6de1e4e12
 ```
 
 ## Verifying image signatures
@@ -127,7 +127,7 @@ Pick one image from this list and verify its signature using
 the `cosign verify` command:
 
 ```shell
-cosign verify registry.k8s.io/kube-apiserver-amd64:v1.37.2 \
+cosign verify registry.k8s.io/kube-apiserver-amd64:v1.37.3 \
   --certificate-identity krel-trust@k8s-releng-prod.iam.gserviceaccount.com \
   --certificate-oidc-issuer https://accounts.google.com \
   | jq .
@@ -136,7 +136,7 @@ cosign verify registry.k8s.io/kube-apiserver-amd64:v1.37.2 \
 ### Verifying images for all control plane components
 
 To verify all signed control plane images for the latest stable version
-(v1.37.2), please run the following commands:
+(v1.37.3), please run the following commands:
 
 ```shell
 curl -Ls "https://sbom.k8s.io/$(curl -Ls https://dl.k8s.io/release/stable.txt)/release" \
@@ -172,7 +172,7 @@ provenance to the images that it builds, which registry.k8s.io serves as an
 of the image. To verify it, run:
 
 ```shell
-cosign verify-attestation registry.k8s.io/kube-apiserver-amd64:v1.37.2 \
+cosign verify-attestation registry.k8s.io/kube-apiserver-amd64:v1.37.3 \
   --new-bundle-format \
   --type slsaprovenance1 \
   --certificate-identity krel-staging@k8s-releng-prod.iam.gserviceaccount.com \
@@ -197,7 +197,7 @@ For the images of releases published since v1.38.0-beta.0, the summary claims
 SLSA build level 1 or higher. To check that, run:
 
 ```shell
-cosign verify-attestation registry.k8s.io/kube-apiserver-amd64:v1.37.2 \
+cosign verify-attestation registry.k8s.io/kube-apiserver-amd64:v1.37.3 \
   --new-bundle-format \
   --type https://slsa.dev/verification_summary/v1 \
   --certificate-identity promoter-summaries@k8s-releng-prod.iam.gserviceaccount.com \

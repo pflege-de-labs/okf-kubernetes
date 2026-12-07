@@ -4,16 +4,16 @@ title: Pods
 description: _Pods_ are the smallest deployable units of computing that you can create and manage in Kubernetes.
 resource: https://kubernetes.io/docs/concepts/workloads/pods/
 tags: [kubernetes, concepts, workloads]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/concepts/workloads/pods/_index.md
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/docs/concepts/workloads/pods/_index.md
     title: 'Kubernetes website source: concepts/workloads/pods/_index.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/concepts/workloads/pods/
     title: Pods | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: content/en/docs/concepts/workloads/pods/_index.md
 ---
 
@@ -70,7 +70,7 @@ Pods in a Kubernetes cluster are used in two main ways:
 
 The following is an example of a Pod which consists of a container running the image `nginx:1.14.2`.
 
-[`pods/simple-pod.yaml`](https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/examples/pods/simple-pod.yaml)
+[`pods/simple-pod.yaml`](https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/examples/pods/simple-pod.yaml)
 
 ```yaml
 apiVersion: v1

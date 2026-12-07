@@ -4,16 +4,16 @@ title: Extend the Kubernetes API with CustomResourceDefinitions
 description: This page shows how to install a custom resource into the Kubernetes API by creating a CustomResourceDefinition.
 resource: https://kubernetes.io/docs/tasks/extend-kubernetes/custom-resources/custom-resource-definitions/
 tags: [kubernetes, tasks, extend-kubernetes]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/tasks/extend-kubernetes/custom-resources/custom-resource-definitions.md
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/docs/tasks/extend-kubernetes/custom-resources/custom-resource-definitions.md
     title: 'Kubernetes website source: tasks/extend-kubernetes/custom-resources/custom-resource-definitions.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/tasks/extend-kubernetes/custom-resources/custom-resource-definitions/
     title: Extend the Kubernetes API with CustomResourceDefinitions | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: content/en/docs/tasks/extend-kubernetes/custom-resources/custom-resource-definitions.md
 min_kubernetes_server_version: "1.16"
 ---
@@ -1700,7 +1700,7 @@ selectable fields.
 
 Save the CustomResourceDefinition to `shirt-resource-definition.yaml`:
 
-[`customresourcedefinition/shirt-resource-definition.yaml`](https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/examples/customresourcedefinition/shirt-resource-definition.yaml)
+[`customresourcedefinition/shirt-resource-definition.yaml`](https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/examples/customresourcedefinition/shirt-resource-definition.yaml)
 
 ```yaml
 apiVersion: apiextensions.k8s.io/v1
@@ -1749,7 +1749,7 @@ kubectl apply -f https://k8s.io/examples/customresourcedefinition/shirt-resource
 
 Define some Shirts by editing `shirt-resources.yaml`; for example:
 
-[`customresourcedefinition/shirt-resources.yaml`](https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/examples/customresourcedefinition/shirt-resources.yaml)
+[`customresourcedefinition/shirt-resources.yaml`](https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/examples/customresourcedefinition/shirt-resources.yaml)
 
 ```yaml
 ---

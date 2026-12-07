@@ -4,16 +4,16 @@ title: Use a Service to Access an Application in a Cluster
 description: This page shows how to create a Kubernetes Service object that external clients can use to access an application running in a cluster.
 resource: https://kubernetes.io/docs/tasks/access-application-cluster/service-access-application-cluster/
 tags: [kubernetes, tasks, access-application-cluster]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/tasks/access-application-cluster/service-access-application-cluster.md
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/docs/tasks/access-application-cluster/service-access-application-cluster.md
     title: 'Kubernetes website source: tasks/access-application-cluster/service-access-application-cluster.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/tasks/access-application-cluster/service-access-application-cluster/
     title: Use a Service to Access an Application in a Cluster | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: content/en/docs/tasks/access-application-cluster/service-access-application-cluster.md
 ---
 
@@ -45,7 +45,7 @@ or you can use one of these Kubernetes playgrounds:
 
 Here is the configuration file for the application Deployment:
 
-[`service/access/hello-application.yaml`](https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/examples/service/access/hello-application.yaml)
+[`service/access/hello-application.yaml`](https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/examples/service/access/hello-application.yaml)
 
 ```yaml
 apiVersion: apps/v1

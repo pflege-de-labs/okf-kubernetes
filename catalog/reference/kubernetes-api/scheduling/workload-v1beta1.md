@@ -4,16 +4,16 @@ title: Workload
 description: Workload allows for expressing scheduling constraints that should be used when managing the lifecycle of workloads from the scheduling perspective, including scheduling, preemption, eviction and other phases. Workload API enablement is toggled by the GenericWorkload feature gate.
 resource: https://kubernetes.io/docs/reference/kubernetes-api/scheduling/workload-v1beta1/
 tags: [kubernetes, reference, kubernetes-api]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/reference/kubernetes-api/scheduling/workload-v1beta1.md
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/docs/reference/kubernetes-api/scheduling/workload-v1beta1.md
     title: 'Kubernetes website source: reference/kubernetes-api/scheduling/workload-v1beta1.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/reference/kubernetes-api/scheduling/workload-v1beta1/
     title: Workload | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: content/en/docs/reference/kubernetes-api/scheduling/workload-v1beta1.md
 api_metadata:
   apiVersion: scheduling.k8s.io/v1beta1

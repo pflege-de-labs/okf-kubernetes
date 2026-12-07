@@ -4,16 +4,16 @@ title: Pull an Image from a Private Registry
 description: This page shows how to create a Pod that uses a Secret to pull an image from a private container image registry or repository.
 resource: https://kubernetes.io/docs/tasks/configure-pod-container/pull-image-private-registry/
 tags: [kubernetes, tasks, configure-pod-container]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/tasks/configure-pod-container/pull-image-private-registry.md
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/docs/tasks/configure-pod-container/pull-image-private-registry.md
     title: 'Kubernetes website source: tasks/configure-pod-container/pull-image-private-registry.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/tasks/configure-pod-container/pull-image-private-registry/
     title: Pull an Image from a Private Registry | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: content/en/docs/tasks/configure-pod-container/pull-image-private-registry.md
 ---
 
@@ -204,7 +204,7 @@ You have successfully set your Docker credentials as a Secret called `regcred` i
 
 Here is a manifest for an example Pod that needs access to your Docker credentials in `regcred`:
 
-[`pods/private-reg-pod.yaml`](https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/examples/pods/private-reg-pod.yaml)
+[`pods/private-reg-pod.yaml`](https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/examples/pods/private-reg-pod.yaml)
 
 ```yaml
 apiVersion: v1

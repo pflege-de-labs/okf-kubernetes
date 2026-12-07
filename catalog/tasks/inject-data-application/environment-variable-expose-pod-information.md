@@ -4,16 +4,16 @@ title: Expose Pod Information to Containers Through Environment Variables
 description: This page shows how a Pod can use environment variables to expose information about itself to containers running in the Pod, using the _downward API_.
 resource: https://kubernetes.io/docs/tasks/inject-data-application/environment-variable-expose-pod-information/
 tags: [kubernetes, tasks, inject-data-application]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/tasks/inject-data-application/environment-variable-expose-pod-information.md
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/docs/tasks/inject-data-application/environment-variable-expose-pod-information.md
     title: 'Kubernetes website source: tasks/inject-data-application/environment-variable-expose-pod-information.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/tasks/inject-data-application/environment-variable-expose-pod-information/
     title: Expose Pod Information to Containers Through Environment Variables | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: content/en/docs/tasks/inject-data-application/environment-variable-expose-pod-information.md
 ---
 
@@ -53,7 +53,7 @@ or you can use one of these Kubernetes playgrounds:
 In this part of exercise, you create a Pod that has one container, and you
 project Pod-level fields into the running container as environment variables.
 
-[`pods/inject/dapi-envars-pod.yaml`](https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/examples/pods/inject/dapi-envars-pod.yaml)
+[`pods/inject/dapi-envars-pod.yaml`](https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/examples/pods/inject/dapi-envars-pod.yaml)
 
 ```yaml
 apiVersion: v1
@@ -178,7 +178,7 @@ rather than from the Pod overall.
 
 Here is a manifest for another Pod that again has just one container:
 
-[`pods/inject/dapi-envars-container.yaml`](https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/examples/pods/inject/dapi-envars-container.yaml)
+[`pods/inject/dapi-envars-container.yaml`](https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/examples/pods/inject/dapi-envars-container.yaml)
 
 ```yaml
 apiVersion: v1

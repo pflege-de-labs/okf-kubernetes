@@ -4,16 +4,16 @@ title: Access DRA Device Metadata
 description: This page shows you how to access device metadata from containers that use _dynamic resource allocation (DRA)_.
 resource: https://kubernetes.io/docs/tasks/configure-pod-container/assign-resources/access-dra-device-metadata/
 tags: [kubernetes, tasks, configure-pod-container]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/tasks/configure-pod-container/assign-resources/access-dra-device-metadata.md
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/docs/tasks/configure-pod-container/assign-resources/access-dra-device-metadata.md
     title: 'Kubernetes website source: tasks/configure-pod-container/assign-resources/access-dra-device-metadata.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/tasks/configure-pod-container/assign-resources/access-dra-device-metadata/
     title: Access DRA Device Metadata | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: content/en/docs/tasks/configure-pod-container/assign-resources/access-dra-device-metadata.md
 min_kubernetes_server_version: v1.37
 ---
@@ -68,7 +68,7 @@ device metadata files appear inside the container at:
 
 1. Review the following example manifest:
 
-   [`dra/dra-device-metadata-pod.yaml`](https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/examples/dra/dra-device-metadata-pod.yaml)
+   [`dra/dra-device-metadata-pod.yaml`](https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/examples/dra/dra-device-metadata-pod.yaml)
 
 ```yaml
 apiVersion: resource.k8s.io/v1
@@ -168,7 +168,7 @@ The `<podClaimName>` corresponds to the `name` field in the Pod's
 
 1. Review the following example manifest:
 
-   [`dra/dra-device-metadata-template-pod.yaml`](https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/examples/dra/dra-device-metadata-template-pod.yaml)
+   [`dra/dra-device-metadata-template-pod.yaml`](https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/examples/dra/dra-device-metadata-template-pod.yaml)
 
 ```yaml
 apiVersion: resource.k8s.io/v1

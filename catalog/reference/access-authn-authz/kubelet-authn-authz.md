@@ -4,16 +4,16 @@ title: Kubelet authentication/authorization
 description: A kubelet's HTTPS endpoint exposes APIs which give access to data of varying sensitivity, and allow you to perform operations with varying levels of power on the node and within containers.
 resource: https://kubernetes.io/docs/reference/access-authn-authz/kubelet-authn-authz/
 tags: [kubernetes, reference, access-authn-authz]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/reference/access-authn-authz/kubelet-authn-authz.md
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/docs/reference/access-authn-authz/kubelet-authn-authz.md
     title: 'Kubernetes website source: reference/access-authn-authz/kubelet-authn-authz.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/reference/access-authn-authz/kubelet-authn-authz/
     title: Kubelet authentication/authorization | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: content/en/docs/reference/access-authn-authz/kubelet-authn-authz.md
 ---
 

@@ -4,16 +4,16 @@ title: Horizontal Pod Autoscaling
 description: In Kubernetes, a _HorizontalPodAutoscaler_ automatically updates a workload resource (such as a Deployment or StatefulSet), with the aim of automatically scaling capacity to match demand.
 resource: https://kubernetes.io/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale/
 tags: [kubernetes, concepts, workloads]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale.md
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale.md
     title: 'Kubernetes website source: concepts/workloads/autoscaling/horizontal-pod-autoscale.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale/
     title: Horizontal Pod Autoscaling | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: content/en/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale.md
 ---
 
@@ -703,7 +703,7 @@ You can also read more about [_vertical_ Pod autoscaling](/concepts/workloads/au
 For more information on HorizontalPodAutoscaler:
 
 - Read a [walkthrough example](/tasks/run-application/horizontal-pod-autoscale-walkthrough.md) for horizontal pod autoscaling.
-- Read documentation for [`kubectl autoscale`](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands/#autoscale).
+- Read documentation for [`kubectl autoscale`](/reference/kubectl/generated/kubectl_autoscale.md).
 - If you would like to write your own custom metrics adapter, check out the
   [boilerplate](https://github.com/kubernetes-sigs/custom-metrics-apiserver) to get started.
 - Read the [API reference](https://kubernetes.io/docs/reference/kubernetes-api/workload-resources/horizontal-pod-autoscaler-v2/) for HorizontalPodAutoscaler.

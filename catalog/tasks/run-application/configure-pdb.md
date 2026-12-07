@@ -4,16 +4,16 @@ title: Specifying a Disruption Budget for your Application
 description: This page shows how to limit the number of concurrent disruptions that your application experiences, allowing for higher availability while permitting the cluster administrator to manage the clusters nodes.
 resource: https://kubernetes.io/docs/tasks/run-application/configure-pdb/
 tags: [kubernetes, tasks, run-application]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/tasks/run-application/configure-pdb.md
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/docs/tasks/run-application/configure-pdb.md
     title: 'Kubernetes website source: tasks/run-application/configure-pdb.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/tasks/run-application/configure-pdb/
     title: Specifying a Disruption Budget for your Application | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: content/en/docs/tasks/run-application/configure-pdb.md
 min_kubernetes_server_version: v1.21
 ---
@@ -128,6 +128,12 @@ A `PodDisruptionBudget` has three fields:
 **Note:**
 An empty selector (`{}`) matches every pod in the namespace.
 
+**Caution:**
+Do not use overlapping PDB selectors that select the same Pod. If a Pod matches more than
+one PodDisruptionBudget, the eviction API rejects eviction of that Pod. Overlapping
+selectors are unsupported except for a short, intentional migration between PDBs
+(see [Arbitrary workloads and arbitrary selectors](#arbitrary-controllers-and-selectors)).
+
 You can specify only one of `maxUnavailable` and `minAvailable` in a single `PodDisruptionBudget`.
 `maxUnavailable` can only be used to control the eviction of pods
 that all have the same associated controller managing them. In the examples below, "desired replicas"
@@ -170,7 +176,7 @@ You can find examples of pod disruption budgets defined below. They match pods w
 
 Example PDB Using minAvailable:
 
-[`policy/zookeeper-pod-disruption-budget-minavailable.yaml`](https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/examples/policy/zookeeper-pod-disruption-budget-minavailable.yaml)
+[`policy/zookeeper-pod-disruption-budget-minavailable.yaml`](https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/examples/policy/zookeeper-pod-disruption-budget-minavailable.yaml)
 
 ```yaml
 apiVersion: policy/v1
@@ -186,7 +192,7 @@ spec:
 
 Example PDB Using maxUnavailable:
 
-[`policy/zookeeper-pod-disruption-budget-maxunavailable.yaml`](https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/examples/policy/zookeeper-pod-disruption-budget-maxunavailable.yaml)
+[`policy/zookeeper-pod-disruption-budget-maxunavailable.yaml`](https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/examples/policy/zookeeper-pod-disruption-budget-maxunavailable.yaml)
 
 ```yaml
 apiVersion: policy/v1
@@ -323,6 +329,15 @@ It is not possible to use other availability configurations,
 because Kubernetes cannot derive a total number of pods without a supported owning resource.
 
 You can use a selector which selects a subset or superset of the pods belonging to a
-workload resource. The eviction API will disallow eviction of any pod covered by multiple PDBs,
-so most users will want to avoid overlapping selectors. One reasonable use of overlapping
-PDBs is when pods are being transitioned from one PDB to another.
+workload resource. Prefer selectors that do not overlap with other PodDisruptionBudgets in
+the same namespace.
+
+**Caution:**
+If a Pod matches more than one PodDisruptionBudget, the eviction API disallows eviction of
+that Pod. Kubernetes does not support overlapping PDBs as an ongoing way to protect the same
+Pods.
+
+One intentional exception is a short migration, when you transition Pods from one PDB to
+another and selectors briefly overlap. During that window those Pods cannot be evicted via
+the eviction API until only one PDB continues to match them. Each matching PDB still
+selects the Pods and updates its own status.

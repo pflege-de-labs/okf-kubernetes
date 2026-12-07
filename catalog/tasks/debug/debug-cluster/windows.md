@@ -4,16 +4,16 @@ title: Windows debugging tips
 description: Ensure that your pause image is compatible with your Windows OS version.
 resource: https://kubernetes.io/docs/tasks/debug/debug-cluster/windows/
 tags: [kubernetes, tasks, debug]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/tasks/debug/debug-cluster/windows.md
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/docs/tasks/debug/debug-cluster/windows.md
     title: 'Kubernetes website source: tasks/debug/debug-cluster/windows.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/tasks/debug/debug-cluster/windows/
     title: Windows debugging tips | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: content/en/docs/tasks/debug/debug-cluster/windows.md
 ---
 

@@ -4,16 +4,16 @@ title: Mixed Version Proxy
 description: Kubernetes 1.37 includes a beta feature that lets an API Server proxy resource requests to other _peer_ API servers.
 resource: https://kubernetes.io/docs/concepts/architecture/mixed-version-proxy/
 tags: [kubernetes, concepts, architecture]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/concepts/architecture/mixed-version-proxy.md
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/docs/concepts/architecture/mixed-version-proxy.md
     title: 'Kubernetes website source: concepts/architecture/mixed-version-proxy.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/concepts/architecture/mixed-version-proxy/
     title: Mixed Version Proxy | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: content/en/docs/concepts/architecture/mixed-version-proxy.md
 ---
 

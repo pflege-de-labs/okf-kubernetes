@@ -4,16 +4,16 @@ title: User Impersonation
 description: User _impersonation_ is a method of allowing authenticated users to act as another user, group, or service account through HTTP headers.
 resource: https://kubernetes.io/docs/reference/access-authn-authz/user-impersonation/
 tags: [kubernetes, reference, access-authn-authz]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/reference/access-authn-authz/user-impersonation.md
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/docs/reference/access-authn-authz/user-impersonation.md
     title: 'Kubernetes website source: reference/access-authn-authz/user-impersonation.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/reference/access-authn-authz/user-impersonation/
     title: User Impersonation | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: content/en/docs/reference/access-authn-authz/user-impersonation.md
 ---
 

@@ -4,16 +4,16 @@ title: DaemonSet
 description: A DaemonSet defines Pods that provide node-local facilities. These might be fundamental to the operation of your cluster, such as a networking helper tool, or be part of an add-on.
 resource: https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/
 tags: [kubernetes, concepts, workloads]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/concepts/workloads/controllers/daemonset.md
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/docs/concepts/workloads/controllers/daemonset.md
     title: 'Kubernetes website source: concepts/workloads/controllers/daemonset.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/
     title: DaemonSet | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: content/en/docs/concepts/workloads/controllers/daemonset.md
 ---
 
@@ -40,7 +40,7 @@ different flags and/or different memory and cpu requests for different hardware 
 You can describe a DaemonSet in a YAML file. For example, the `daemonset.yaml` file below
 describes a DaemonSet that runs the fluentd-elasticsearch Docker image:
 
-[`controllers/daemonset.yaml`](https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/examples/controllers/daemonset.yaml)
+[`controllers/daemonset.yaml`](https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/examples/controllers/daemonset.yaml)
 
 ```yaml
 apiVersion: apps/v1

@@ -4,16 +4,16 @@ title: Volume Types
 description: This page lists details for every in-tree volume type, including those that have been deprecated and removed.
 resource: https://kubernetes.io/docs/reference/storage/volume-types/
 tags: [kubernetes, reference, storage]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/reference/storage/volume-types.md
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/docs/reference/storage/volume-types.md
     title: 'Kubernetes website source: reference/storage/volume-types.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/reference/storage/volume-types/
     title: Volume Types | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: content/en/docs/reference/storage/volume-types.md
 ---
 
@@ -442,7 +442,7 @@ artifact) which is available on the kubelet's host machine.
 
 An example of using the `image` volume source is:
 
-[`pods/image-volumes.yaml`](https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/examples/pods/image-volumes.yaml)
+[`pods/image-volumes.yaml`](https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/examples/pods/image-volumes.yaml)
 
 ```yaml
 apiVersion: v1
@@ -507,7 +507,7 @@ The following fields are available for the `image` type:
 
 `reference`
 : Artifact reference to be used. For example, you could specify
-  `registry.k8s.io/conformance:v1.37.2` to load the
+  `registry.k8s.io/conformance:v1.37.3` to load the
   files from the Kubernetes conformance test image. Behaves in the same way as
   `pod.spec.containers[*].image`. Pull secrets will be assembled in the same way
   as for the container image by looking up node credentials, service account image

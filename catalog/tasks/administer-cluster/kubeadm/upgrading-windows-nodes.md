@@ -4,16 +4,16 @@ title: Upgrading Windows nodes
 description: This page explains how to upgrade a Windows node created with kubeadm.
 resource: https://kubernetes.io/docs/tasks/administer-cluster/kubeadm/upgrading-windows-nodes/
 tags: [kubernetes, tasks, administer-cluster]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/tasks/administer-cluster/kubeadm/upgrading-windows-nodes.md
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/docs/tasks/administer-cluster/kubeadm/upgrading-windows-nodes.md
     title: 'Kubernetes website source: tasks/administer-cluster/kubeadm/upgrading-windows-nodes.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/tasks/administer-cluster/kubeadm/upgrading-windows-nodes/
     title: Upgrading Windows nodes | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: content/en/docs/tasks/administer-cluster/kubeadm/upgrading-windows-nodes.md
 min_kubernetes_server_version: "1.17"
 ---
@@ -40,8 +40,8 @@ upgrade the control plane nodes before upgrading your Windows nodes.
 1.  From the Windows node, upgrade kubeadm:
 
     ```powershell
-    # replace 1.37.2 with your desired version
-    curl.exe -Lo <path-to-kubeadm.exe>  "https://dl.k8s.io/v1.37.2/bin/windows/amd64/kubeadm.exe"
+    # replace 1.37.3 with your desired version
+    curl.exe -Lo <path-to-kubeadm.exe>  "https://dl.k8s.io/v1.37.3/bin/windows/amd64/kubeadm.exe"
     ```
 
 ### Drain the node
@@ -75,7 +75,7 @@ upgrade the control plane nodes before upgrading your Windows nodes.
 
     ```powershell
     stop-service kubelet
-    curl.exe -Lo <path-to-kubelet.exe> "https://dl.k8s.io/v1.37.2/bin/windows/amd64/kubelet.exe"
+    curl.exe -Lo <path-to-kubelet.exe> "https://dl.k8s.io/v1.37.3/bin/windows/amd64/kubelet.exe"
     restart-service kubelet
     ```
 
@@ -83,7 +83,7 @@ upgrade the control plane nodes before upgrading your Windows nodes.
 
     ```powershell
     stop-service kube-proxy
-    curl.exe -Lo <path-to-kube-proxy.exe> "https://dl.k8s.io/v1.37.2/bin/windows/amd64/kube-proxy.exe"
+    curl.exe -Lo <path-to-kube-proxy.exe> "https://dl.k8s.io/v1.37.3/bin/windows/amd64/kube-proxy.exe"
     restart-service kube-proxy
     ```
 

@@ -4,16 +4,16 @@ title: Assign Extended Resources to a Container
 description: This page shows how to assign extended resources to a Container.
 resource: https://kubernetes.io/docs/tasks/configure-pod-container/extended-resource/
 tags: [kubernetes, tasks, configure-pod-container]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/tasks/configure-pod-container/extended-resource.md
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/docs/tasks/configure-pod-container/extended-resource.md
     title: 'Kubernetes website source: tasks/configure-pod-container/extended-resource.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/tasks/configure-pod-container/extended-resource/
     title: Assign Extended Resources to a Container | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: content/en/docs/tasks/configure-pod-container/extended-resource.md
 ---
 
@@ -49,7 +49,7 @@ descriptive resource name.
 
 Here is the configuration file for a Pod that has one Container:
 
-[`pods/resource/extended-resource-pod.yaml`](https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/examples/pods/resource/extended-resource-pod.yaml)
+[`pods/resource/extended-resource-pod.yaml`](https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/examples/pods/resource/extended-resource-pod.yaml)
 
 ```yaml
 apiVersion: v1
@@ -101,7 +101,7 @@ Requests:
 Here is the configuration file for a Pod that has one Container. The Container requests
 two dongles.
 
-[`pods/resource/extended-resource-pod-2.yaml`](https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/examples/pods/resource/extended-resource-pod-2.yaml)
+[`pods/resource/extended-resource-pod-2.yaml`](https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/examples/pods/resource/extended-resource-pod-2.yaml)
 
 ```yaml
 apiVersion: v1

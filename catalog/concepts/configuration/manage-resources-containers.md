@@ -4,16 +4,16 @@ title: Resource Management for Pods and Containers
 description: When you specify a Pod, you can optionally specify how much of each resource a container needs.
 resource: https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/
 tags: [kubernetes, concepts, configuration]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/concepts/configuration/manage-resources-containers.md
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/docs/concepts/configuration/manage-resources-containers.md
     title: 'Kubernetes website source: concepts/configuration/manage-resources-containers.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/
     title: Resource Management for Pods and Containers | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: content/en/docs/concepts/configuration/manage-resources-containers.md
 ---
 
@@ -272,7 +272,7 @@ container has explicit requests and limits set. However, the
 within the Pod resource boundaries, as it does not have explicit requests and limits
 set.
 
-[`pods/resource/pod-level-resources.yaml`](https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/examples/pods/resource/pod-level-resources.yaml)
+[`pods/resource/pod-level-resources.yaml`](https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/examples/pods/resource/pod-level-resources.yaml)
 
 ```yaml
 apiVersion: v1
@@ -571,7 +571,7 @@ extender.
 Extended resources allocation by DRA allows cluster administrators to specify an `extendedResourceName`
 in DeviceClass, then the devices matching the DeviceClass can be requested from a pod's extended
 resource requests. Read more about
-[Extended Resource allocation by DRA](/concepts/resource-management/dynamic-resource-allocation/dra-features.md#extended-resource).
+[Extended Resource allocation by DRA](/concepts/resource-management/dynamic-resource-allocation/dra-api.md#extended-resource).
 
 ### Consuming extended resources
 
@@ -787,4 +787,4 @@ memory limit (and possibly request) for that container.
 * Read more about the [local ephemeral storage](/concepts/storage/ephemeral-storage.md)
 * Read more about the [kube-scheduler configuration reference (v1)](/reference/config-api/kube-scheduler-config.v1.md)
 * Read more about [Quality of Service classes for Pods](/concepts/workloads/pods/pod-qos.md)
-* Read more about [Extended Resource allocation by DRA](/concepts/resource-management/dynamic-resource-allocation/dra-features.md#extended-resource)
+* Read more about [Extended Resource allocation by DRA](/concepts/resource-management/dynamic-resource-allocation/dra-api.md#extended-resource)

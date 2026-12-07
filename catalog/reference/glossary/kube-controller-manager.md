@@ -4,16 +4,16 @@ title: kube-controller-manager
 description: Control Plane component that runs controller processes.
 resource: https://kubernetes.io/docs/reference/glossary/?all=true#term-kube-controller-manager
 tags: [kubernetes, reference, glossary, architecture, fundamental]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/reference/glossary/kube-controller-manager.md
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/docs/reference/glossary/kube-controller-manager.md
     title: 'Kubernetes website source: reference/glossary/kube-controller-manager.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/reference/glossary/?all=true#term-kube-controller-manager
     title: kube-controller-manager | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: content/en/docs/reference/glossary/kube-controller-manager.md
 ---
 

@@ -4,16 +4,16 @@ title: Define a Command and Arguments for a Container
 description: This page shows how to define commands and arguments when you run a container in a Pod.
 resource: https://kubernetes.io/docs/tasks/inject-data-application/define-command-argument-container/
 tags: [kubernetes, tasks, inject-data-application]
-generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-11-30T16:53:22Z"}
+generated: {by: 'process:okf-kubernetes-okfgen', at: "2026-12-07T16:57:33Z"}
 sources:
   - id: k8s-docs-source
-    resource: https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/docs/tasks/inject-data-application/define-command-argument-container.md
+    resource: https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/docs/tasks/inject-data-application/define-command-argument-container.md
     title: 'Kubernetes website source: tasks/inject-data-application/define-command-argument-container.md'
   - id: k8s-docs
     resource: https://kubernetes.io/docs/tasks/inject-data-application/define-command-argument-container/
     title: Define a Command and Arguments for a Container | Kubernetes documentation
 kubernetes_version: v1.37
-source_commit: 72259a5350eb751dc8c529f1f79df43205f987bd
+source_commit: 1a529eb007f229af0261883815156abdab496655
 source_path: content/en/docs/tasks/inject-data-application/define-command-argument-container.md
 ---
 
@@ -53,7 +53,7 @@ The `command` field corresponds to `ENTRYPOINT`, and the `args` field correspond
 In this exercise, you create a Pod that runs one container. The configuration
 file for the Pod defines a command and two arguments:
 
-[`pods/commands.yaml`](https://github.com/kubernetes/website/blob/72259a5350eb751dc8c529f1f79df43205f987bd/content/en/examples/pods/commands.yaml)
+[`pods/commands.yaml`](https://github.com/kubernetes/website/blob/1a529eb007f229af0261883815156abdab496655/content/en/examples/pods/commands.yaml)
 
 ```yaml
 apiVersion: v1
